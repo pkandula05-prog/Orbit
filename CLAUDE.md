@@ -49,7 +49,7 @@ The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover,
    - The enterprise specialization card sits on the left, lightly highlighted. It shows how the area fares in each future: Solid, Strong, Mixed, Solid.
    - The other four areas sit in a 2×2 grid on the right: data acquisition, RL environments, benchmarks and physical AI.
    - A "Sizing methodology" toggle and a Sources section complete the slide.
-4. **Plan.** "Enterprise specialization could generate $121M over two years." (27.1 + 94.2; the user asked for a two-year revenue title)
+4. **Plan.** "Enterprise specialization could earn $121M of revenue in two years." (27.1 + 94.2; the user asked for a two-year title that names revenue)
    - Four key-assumption boxes on the left: customer, product, pricing, and cost and cash.
    - Three quarterly charts on the right: revenue, gross profit, and cash collected against cash spent with the net.
    - A "Full P&L" toggle shows the quarterly P&L table.
