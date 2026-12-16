@@ -39,7 +39,7 @@ This is an onsite case for a Strategic Finance Lead role at AfterQuery, an AI tr
 The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover, Market forces, Opportunity, Economics, How we win, Decision) jump to each slide, and the bottom-left slide label is hidden. Every slide has a page number in the bottom-right corner. The arrow keys always move the slides, even after clicking a button or the chart. Slide moves take about 0.7 to 1 second and content fades in over about 0.8 seconds, each item about 80ms after the last, rising 14px. The camera fits each slide closely, and the frosted glass is thin enough that the threads show faintly. Each "Sources" toggle opens its list in place, and the slide grows to fit it.
 
 
-1. **Cover.** "AfterQuery Investment Proposal" in title case, the subtitle "Invest in enterprise specialization. Approve up to $2.5M in annual commitments during the first 90 days.", the byline "Praneeth Kandula / December 2026", and a gradient band with no text in it.
+1. **Cover.** "AfterQuery Investment Proposal" in title case, the subtitle "Invest in enterprise specialization. Approve up to $3.25M in annual commitments during the first 90 days.", the byline "Praneeth Kandula / December 2026", and a gradient band with no text in it.
 2. **Futures.** "Four key drivers shape the future of the AI data market."
    - A dark box on the left lists the four drivers: outsourcing, specialization, human judgment and expert willingness.
    - A shared-trunk sankey (from the "Sankey 2 · Shared trunk" reference, at 5/6 scale) leaves the box as one trunk and splits into four future cards. Each branch's width shows the probability: arms race 50%, boutique boom 30%, recursive self-improvement 15%, music stops 5%. The top two branches end level with the top of their cards; the bottom two (recursive and music stops) are centred on their card titles. The sankey sits behind the drivers box. The sankey draws in from left to right over about 1.9 seconds with a soft, feathered edge when the slide opens.
@@ -49,7 +49,7 @@ The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover,
    - The enterprise specialization card sits on the left, lightly highlighted. It shows how the area fares in each future: Solid, Strong, Mixed, Solid.
    - The other four areas sit in a 2×2 grid on the right: data acquisition, RL environments, benchmarks and physical AI.
    - A "Sizing methodology" toggle and a Sources section complete the slide.
-4. **Plan.** "An investment of up to $20M brings in $23M of revenue in 2027."
+4. **Plan.** "Enterprise specialization could generate $121M over two years." (27.1 + 94.2; the user asked for a two-year revenue title)
    - Four key-assumption boxes on the left: customer, product, pricing, and cost and cash.
    - Three quarterly charts on the right: revenue, gross profit, and cash collected against cash spent with the net.
    - A "Full P&L" toggle shows the quarterly P&L table.
@@ -60,12 +60,12 @@ The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover,
      2. Prove the return, then turn it into a case study.
      3. Land one bundle, then grow by workflow.
      4. Keep each customer's data secure. 73% of executives name data privacy and security as their top AI risk.
-6. **90-day ask.** "Approve $2.5M to accelerate the enterprise pipeline in 90 days."
+6. **90-day ask.** "Approve $3.25M to accelerate the enterprise pipeline in 90 days."
    - A cost table, $2.44M in total (see below). There is no closing line under it.
    - Three milestones:
-     - $200M+ qualified pipeline by month six;
+     - $230M+ qualified pipeline by month six;
      - 10–15% of qualified leads convert to a signed bundle;
-     - 2× gross profit per bundle over the cost to win it.
+     - 2.5× gross profit per bundle over the cost to win it.
 
 **Open items:**
 
@@ -73,6 +73,49 @@ The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover,
 - Decide whether to rename the artifact, which is still titled "Where AfterQuery goes next".
 - Write the AI-use disclosure.
 - Prepare Part 2 on sales compensation.
+
+## Model basis now: the user's workbook v3 (Dec 16, 2026)
+
+The deck now follows the user's own workbook (`test-excel_3.xlsx`, uploaded Dec 16). Do not edit the user's workbook; read it only. Sections further down describe the older $3M model and are kept for history.
+
+- **Market sizing.**
+
+  | Area | Size |
+  |---|---|
+  | Enterprise: 1,000 largest × 45–55% deploying (KPMG) × $6–8M (a16z) × 40–50% no app layer | $1.1–2.2B |
+  | Data acquisition: sell rates 0.5/2/3% low, 1/4/6% high; 617–1,234 sellers; $828M–1.7B paid; ÷0.7 | $1.2–2.4B |
+  | RL: $0.75–1B per lab (The Information) × 4–6 labs | $3–6B |
+  | Benchmarks: labs 15–20 × 4–6 releases × 15–20 runs × 100 tasks (Mercor) × $500 (Epoch) = $45–120M; enterprises 1,000 × 45–55% × 2–4 × $25K = $23–55M; ÷0.7 | $96–250M |
+  | Physical AI: 10M h × 4–6% × $30–40 × 10–15 companies | $120–360M |
+
+  - Map sources are numbered [1]–[10] to match the workbook: Census, micro1/Polyshares/Spirit, The Information "Co-Workers" (Sep 16, 2025), Vals AI, Mercor APEX, Epoch AI, KPMG, LangChain, Goldman Sachs, a16z.
+- **Model inputs.**
+  - Bundle: $3.5M; retainer: 5% of the price ($175K) with a 50% attach rate.
+  - Retainers start at signing + 4 in the user's row 7.
+  - Delivery is costed over a 2-quarter ongoing window: engineers $0.8M per active project-year, leads $0.06M (75% billable). That is about $1.13M a bundle, a 67% margin.
+  - Sales leads 1 → 2, AEs 4 → 8, CS 4 → 6, platform engineers 4 → 8. R&D materials are $12K per R&D head.
+- **Outputs.**
+
+  | | 2027 | 2028 |
+  |---|---|---|
+  | Revenue | 27.1 | 94.2 |
+  | Gross profit | 17.8 | 62.9 |
+  | Operating profit | 3.9 | 25.5 |
+  | S&M | 9.47 | 27.3 |
+  | Collected | 21.0 | 84.3 |
+  | Spent | 23.2 | 68.7 |
+
+  - Gross margin over the two years is 67%.
+  - Cash is lowest at $17.6M in Q3 2027, a draw of about $2.4M.
+- **90-day ask: $3.24M (titled $3.25M).**
+  - Sales lead and 4 AEs: $1.40M.
+  - 4 FDEs at $400K: $1.60M (2 bundles × 3 ÷ 1.5).
+  - Conferences: $0.15M.
+  - Lists: $0.04M.
+  - Incentive pool: $0.05M.
+  - Pipeline: 67–100 opportunities × $3.5M = $233–350M, shown as $230M+.
+  - Return: $2.37M gross profit ÷ $0.95M cost to win = 2.5×.
+- The slide 4 charts and P&L are generated by `upd/gen.py` in the scratchpad from the workbook's cached values.
 
 ## Market sizing basis (2027)
 
