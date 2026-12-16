@@ -6,7 +6,7 @@ This file holds everything a new session needs to continue the AfterQuery (AQ) c
 
 - `afterquery-deck.html` is the presentation as one self-contained HTML file. Open it in a browser and use the arrow keys to step through.
 - `afterquery-workbook.xlsx` is the workbook. It has three tabs (Market sizing, Financial model, 90-day ask), all with live formulas. Assumptions sit on the left; calculations and the model sit on the right.
-- `AfterQuery-Investment-Proposal.pdf` is the PDF export: six 1600×900 pages, titles aligned, sources open, toggles hidden. Slides 3–5 are tightened so they fit 900px with sources open (sources flow inline at 11px). It is built by `pdf2.js` in the scratchpad (injected print CSS, then PIL).
+- `AfterQuery-Investment-Proposal.pdf` is the PDF export: six 1600×900 vector pages (1200×675pt) with real, selectable text, sources open and toggles hidden. It is built by `pdfvec.js` in the scratchpad (also copied to `/home/user/deck/`): it plays each slide, opens the sources, injects print CSS (frames stacked at 1600×900, `#glow` and `#trail` hidden, since their 13,000px width made Chromium shrink pages to two-thirds) and calls Playwright `page.pdf`. Slides 3–5 fit 900px with sources open.
 - The live artifact is at https://claude.ai/artifact/S4jT8d3GkuxxjazvLPUFn9 (slug `caf9dbdf-e9f7-4346-81e4-0cabc84b596a`). It is private to the owner.
 - The Python model the deck was built from is `plan.py` (in the session's working folder `/home/user/deck/model/`, not in this repo). The workbook reproduces it exactly.
 
@@ -49,7 +49,7 @@ The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover,
    - The enterprise specialization card sits on the left, lightly highlighted. It shows how the area fares in each future: Solid, Strong, Mixed, Solid.
    - The other four areas sit in a 2×2 grid on the right: data acquisition, RL environments, benchmarks and physical AI.
    - A "Sizing methodology" toggle and a Sources section complete the slide.
-4. **Plan.** "Enterprise specialization could earn $119M of revenue in two years." (18.4 + 101.0; the user asked for a two-year title that names revenue)
+4. **Plan.** "Enterprise specialization could earn $102M of revenue in two years." (15.75 + 86.55; the user asked for a two-year title that names revenue)
    - Four key-assumption boxes on the left: customer, product, pricing, and cost and cash.
    - Three quarterly charts on the right: revenue, gross profit, and cash collected against cash spent with the net.
    - A "Full P&L" toggle shows the quarterly P&L table.
@@ -64,8 +64,8 @@ The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover,
    - A cost table, $2.84M in total (see the model basis section). There is no closing line under it.
    - Three milestones, each with a target and a decision (from the user's table). Labels start with a capital letter, and there is no "Decision" label above the decision text:
      - day 90: 2+ committed design partners. Decision: pause expansion if customers won't commit to paid engagements.
-     - month 6: $230M+ qualified pipeline. Decision: reassess the go-to-market motion if qualified demand is materially below plan.
-     - initial deployments: 2–3× projected gross profit over acquisition cost. Decision: reprice or narrow the offering if the economics fall short. The model now gives 3.5× ($2.37M ÷ $0.68M), with commission at 5%.
+     - month 6: $200M+ qualified pipeline. Decision: reassess the go-to-market motion if qualified demand is materially below plan.
+     - initial deployments: 2–3× projected gross profit over acquisition cost. Decision: reprice or narrow the offering if the economics fall short. The model now gives about 3.1× ($1.87M ÷ $0.61M), with a $3M bundle and commission at 5%.
 
 **Open items:**
 
@@ -74,9 +74,9 @@ The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover,
 - Write the AI-use disclosure.
 - Prepare Part 2 on sales compensation.
 
-## Model basis now: the user's workbook v4 (Dec 16, 2026)
+## Model basis now: the user's workbook v5 (Dec 16, 2026)
 
-The deck now follows the user's own workbook (`AfterQuery_Market_Size__Model_Workbook.xlsx`, latest upload `69dcadb1-…`, Dec 16, which cut commission from 8% to 5% of bookings). v4 changed only the Financial model tab: signings 0/1/4/5 in 2027 and 10/8/6/6 in 2028, customer success 2 → 4, marketing at least $0.05M a quarter, and 2028 formulas now use the E columns. Do not edit the user's workbook; read it only. Sections further down describe the older $3M model and are kept for history.
+The deck now follows the user's own workbook (`AfterQuery_Market_Size__Model_Workbook.xlsx`, latest upload `4f852582-…`, Dec 16, which cut the bundle price from $3.5M to $3M; the one before, `69dcadb1-…`, cut commission from 8% to 5% of bookings). v4 changed only the Financial model tab: signings 0/1/4/5 in 2027 and 10/8/6/6 in 2028, customer success 2 → 4, marketing at least $0.05M a quarter, and 2028 formulas now use the E columns. Do not edit the user's workbook; read it only. Sections further down describe the older $3M model and are kept for history.
 
 - **Market sizing.** On the map cards, headline sizes are whole numbers: $2–3B for enterprise, $1–2B for data acquisition, $3–6B for RL, $96–250M for benchmarks and $120–360M for physical AI. The formula strips keep the decimals.
 
@@ -90,23 +90,24 @@ The deck now follows the user's own workbook (`AfterQuery_Market_Size__Model_Wor
 
   - Map sources are numbered [1]–[10] to match the workbook: Census, micro1/Polyshares/Spirit, The Information "Co-Workers" (Sep 16, 2025), Vals AI, Mercor APEX, Epoch AI, KPMG, LangChain, Goldman Sachs, a16z.
 - **Model inputs.**
-  - Bundle: $3.5M, which fits within the $3.6–5.5M a customer spends on data and models ($8–10M × 45–55%); retainer: 5% of the price ($175K) with a 50% attach rate.
+  - Bundle: $3M, which fits within the $3.6–5.5M a customer spends on data and models ($8–10M × 45–55%); retainer: 5% of the price ($150K) with a 50% attach rate.
   - Retainers start at signing + 4 in the user's row 7.
-  - Delivery is costed over a 2-quarter ongoing window: engineers $0.8M per active project-year, leads $0.06M (75% billable). That is about $1.13M a bundle, a 67% margin.
+  - Delivery is costed over a 2-quarter ongoing window: engineers $0.8M per active project-year, leads $0.06M (75% billable). That is about $1.13M a bundle, a 62% margin.
   - Sales leads 1 → 2, AEs 4 → 8, CS 4 → 6, platform engineers 4 → 8. R&D materials are $12K per R&D head.
-- **Outputs (v4).**
+- **Outputs (v5, $3M bundle).**
 
   | | 2027 | 2028 |
   |---|---|---|
-  | Revenue | 18.4 | 101.0 |
-  | Gross profit (margin) | 11.5 (62%) | 68.0 (67%) |
-  | Operating profit | 0.8 | 33.6 |
-  | S&M | 6.76 | 24.8 |
-  | Collected | 17.5 | 87.6 |
-  | Spent | 17.6 | 67.3 |
+  | Revenue | 15.75 | 86.55 |
+  | Gross profit (margin) | 8.85 (56%) | 53.54 (62%) |
+  | Operating profit | −1.08 | 22.71 |
+  | S&M | 6.11 | 21.88 |
+  | Collected | 15.0 | 75.1 |
+  | Spent | 16.8 | 63.8 |
 
-  - Gross margin over the two years is 67%.
-  - Cash is lowest at $18.3M in Q2 2027, a draw of about $1.7M.
+  - Gross margin over the two years is 61%.
+  - Cash is lowest at $18.1M in Q2 2027, a draw of about $1.9M.
+  - Net cash in Q2 and Q3 2028 is −$0.02M and −$0.03M; the chart shows two decimals when a net rounds to zero.
 - **90-day ask: $2.84M (titled $2.85M); the user confirmed keeping $2.85M with customer success.** Refined to the v4 model, which staffs 2 CS from Q1 2027.
   - Sales lead and 4 AEs: $1.40M.
   - Customer success, 2 at $200K: $0.40M.
@@ -114,8 +115,8 @@ The deck now follows the user's own workbook (`AfterQuery_Market_Size__Model_Wor
   - Conferences: $0.15M.
   - Lists: $0.04M.
   - Incentive pool: $0.05M.
-  - Pipeline: $230M+ (unchanged; 10 signings in 2027).
-  - Return: $2.37M gross profit ÷ $0.68M cost to win ($6.76M ÷ 10) = 3.5×. The slide target stays at the user's 2–3×.
+  - Pipeline: $200M+ (10 signings at a 10–15% close rate = 67–100 opportunities × $3M).
+  - Return: $1.87M gross profit ÷ $0.61M cost to win ($6.11M ÷ 10) ≈ 3.1×. The slide target stays at the user's 2–3×.
 - **Full P&L table.** It mirrors the workbook rows, including the S&M and R&D detail lines, with FY columns after each year's quarters. Every cell was checked against the workbook. Rounding is half up, as in Excel.
 - **Mobile (≤760px).** A final override block at the end of the CSS handles the phone layout:
   - the cover subtitle wraps (its nowrap had widened the page to 1,412px);
