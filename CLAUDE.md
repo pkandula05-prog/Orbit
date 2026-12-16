@@ -62,10 +62,10 @@ The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover,
      4. Keep each customer's data secure. 73% of executives name data privacy and security as their top AI risk.
 6. **90-day ask.** "Approve $2.85M to accelerate the enterprise pipeline in 90 days."
    - A cost table, $2.84M in total (see the model basis section). There is no closing line under it.
-   - Three milestones:
-     - $230M+ qualified pipeline by month six;
-     - 10–15% of qualified leads convert to a signed bundle;
-     - 3× gross profit per bundle over the cost to win it.
+   - Three milestones, each with a target and a decision (from the user's table):
+     - day 90: 2+ committed design partners. Decision: pause expansion if customers won't commit to paid engagements.
+     - month 6: $230M+ qualified pipeline. Decision: reassess the go-to-market motion if qualified demand is materially below plan.
+     - initial deployments: 2–3× projected gross profit over acquisition cost. Decision: reprice or narrow the offering if the economics fall short. The model gives 3× ($2.37M ÷ $0.78M).
 
 **Open items:**
 
