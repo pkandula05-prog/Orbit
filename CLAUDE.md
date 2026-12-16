@@ -47,7 +47,7 @@ The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover,
    - Each card shows the description on the left and the four driver ratings on a three-point scale on the right (for example, 3/3 Few buyers).
    - Future colours: arms race #B07548, boutique boom #3E7A53, recursive #7A58A6, music stops #A44848. The drivers box is #3A2718.
 3. **Map.** "Enterprise specialization is the most future-proof investment."
-   - The enterprise specialization card sits on the left, lightly highlighted. Its "Why they buy" reads: "Off-the-shelf models miss the work that is specific to a firm. Custom data, evaluation and implementation close that gap, which cuts costs and raises productivity." It shows how the area fares in each future: Solid, Strong, Mixed, Solid.
+   - The enterprise specialization card sits on the left, lightly highlighted. Its "Why they buy" reads: "Off-the-shelf models miss the work that is specific to a firm. Custom data, evaluation and implementation close that gap, which cuts costs and raises productivity." It shows how the area fares in each future: Solid, Strong, Mixed, Solid. The recursive line reads: "Models can’t check judgment calls like taste or tone, and every firm works differently, so expert data and guided implementation still matter."
    - The other four areas sit in a 2×2 grid on the right: data acquisition, RL environments, benchmarks and physical AI.
    - A "Sizing methodology" toggle and a Sources section complete the slide.
 4. **Plan.** "Enterprise specialization could earn $102M of revenue in two years." (15.75 + 86.55; the user asked for a two-year title that names revenue)
