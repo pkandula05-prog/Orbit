@@ -107,7 +107,7 @@ The deck now follows the user's own workbook (`AfterQuery_Market_Size__Model_Wor
 
   - Gross margin over the two years is 67%.
   - Cash is lowest at $18.2M in Q2 2027, a draw of about $1.8M.
-- **90-day ask: $2.84M (titled $2.85M).** Refined to the v4 model, which staffs 2 CS from Q1 2027.
+- **90-day ask: $2.84M (titled $2.85M); the user confirmed keeping $2.85M with customer success.** Refined to the v4 model, which staffs 2 CS from Q1 2027.
   - Sales lead and 4 AEs: $1.40M.
   - Customer success, 2 at $200K: $0.40M.
   - 2 FDEs at $400K: $0.80M, hired by month three. The model's first bundle starts in Q2 and needs 2 engineers.
