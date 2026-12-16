@@ -531,10 +531,10 @@ ol.msrc.scap li::before{content:counter(s) ". "}
 #f-fut .fr-t .n{width:37px;flex:none;margin-left:7px;font-family:var(--mono);font-weight:500;font-size:13.3px;color:var(--c)}
 #f-fut .fr-t .w{font-weight:600;color:#1D1915}
 #f-fut>.scap{position:absolute;left:84px;top:843px;margin:0;font-size:13.3px;color:#7A746B}
-#f-fut .fsk-rv{transform:scaleX(0);transition:transform .9s cubic-bezier(.45,0,.2,1) .2s}
-#f-fut.play .fsk-rv{transform:scaleX(1)}
+#f-fut .fsk-rv{transform:translateX(-1432px);transition:transform 1.9s cubic-bezier(.37,0,.63,1) .25s}
+#f-fut.play .fsk-rv{transform:translateX(220px)}
 @media (prefers-reduced-motion:reduce){
-#f-fut .fsk-rv{transform:none;transition:none}
+#f-fut .fsk-rv{transform:translateX(220px);transition:none}
 }
 @media (max-width:760px){
 #f-fut .fsk,#f-fut .fsk .fcrit,#f-fut .frows,#f-fut>.scap{position:static;width:auto;height:auto}
@@ -1051,9 +1051,11 @@ ol.msrc.scap li::before{content:counter(s) ". "}
     const span=340*k, top=(430-214)*k, cardH=153, gap=10;
     const el=(n,a)=>{const e=document.createElementNS(NS,n);for(const q in a)e.setAttribute(q,a[q]);return e};
     svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
-    const defs=el("defs",{}), clip=el("clipPath",{id:"fskClip"}), rv=el("rect",{class:"fsk-rv",x:0,y:0,width:W,height:H});
-    clip.appendChild(rv);defs.appendChild(clip);svg.appendChild(defs);
-    const g=el("g",{"clip-path":"url(#fskClip)"});svg.appendChild(g);
+    const F=220, defs=el("defs",{}), mk=el("mask",{id:"fskMask",maskUnits:"userSpaceOnUse",x:-F,y:-20,width:W+2*F,height:H+40}), mg=el("linearGradient",{id:"fskFeather",x1:-F,y1:0,x2:W,y2:0,gradientUnits:"userSpaceOnUse"});
+    [[0,"#fff"],[W/(W+F),"#fff"],[1,"#000"]].forEach(([o,c])=>mg.appendChild(el("stop",{offset:o,"stop-color":c})));
+    const rv=el("rect",{class:"fsk-rv",x:-F,y:-20,width:W+F,height:H+40,fill:"url(#fskFeather)"});
+    mk.appendChild(rv);defs.append(mg,mk);svg.appendChild(defs);
+    const g=el("g",{mask:"url(#fskMask)"});svg.appendChild(g);
     const tan="rgb(190,160,124)";
     g.appendChild(el("path",{d:`M${x0} ${top-rad} Q${x0} ${top} ${x0+rad} ${top} L${x0} ${top} Z M${x0} ${top+span+rad} Q${x0} ${top+span} ${x0+rad} ${top+span} L${x0} ${top+span} Z`,fill:tan,"fill-opacity":.32}));
     const grad=(id,c,stops)=>{const lg=el("linearGradient",{id,x1:x0,y1:0,x2:x1,y2:0,gradientUnits:"userSpaceOnUse"});stops.forEach(([o,col,a])=>lg.appendChild(el("stop",{offset:o,"stop-color":col,"stop-opacity":a})));defs.appendChild(lg)};
@@ -1061,7 +1063,7 @@ ol.msrc.scap li::before{content:counter(s) ". "}
     let y=top;
     rows.forEach((r,i)=>{
       const c=getComputedStyle(r).getPropertyValue("--c").trim(), h=span*ps[i]/tot, a0=y, a1=y+h; y=a1;
-      const cy=i*(cardH+gap)+cardH/2, b0=cy-h/2, b1=cy+h/2;
+      const b0=i*(cardH+gap), b1=b0+h;
       grad("fg"+i,c,[[0,tan,.32],[.18,tan,.3],[1,c,.3]]);
       grad("fs"+i,c,[[0,tan,.85],[.18,tan,.85],[.75,c,.95],[1,c,1]]);
       g.appendChild(el("path",{d:`M${x0} ${a0} H${xs} C${xm} ${a0} ${xm} ${b0} ${x1} ${b0} V${b1} C${xm} ${b1} ${xm} ${a1} ${xs} ${a1} H${x0} Z`,fill:`url(#fg${i})`}));

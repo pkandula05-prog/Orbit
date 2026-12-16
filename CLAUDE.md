@@ -41,7 +41,7 @@ The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover,
 1. **Cover.** "AfterQuery Investment Proposal" in title case, the subtitle "Invest in enterprise specialization. Approve up to $2.5M in annual commitments during the first 90 days.", the byline "Praneeth Kandula / December 2026", and a gradient band with no text in it.
 2. **Futures.** "Four key drivers shape the future of the AI data market."
    - A dark box on the left lists the four drivers: outsourcing, specialization, human judgment and expert willingness.
-   - A shared-trunk sankey (from the "Sankey 2 · Shared trunk" reference, at 5/6 scale) leaves the box as one trunk and splits into four future cards. Each branch's width shows the probability: arms race 50%, boutique boom 30%, recursive self-improvement 15%, music stops 5%. It draws in from left to right when the slide opens.
+   - A shared-trunk sankey (from the "Sankey 2 · Shared trunk" reference, at 5/6 scale) leaves the box as one trunk and splits into four future cards. Each branch's width shows the probability: arms race 50%, boutique boom 30%, recursive self-improvement 15%, music stops 5%. Each branch ends level with the top of its card. The sankey draws in from left to right over about 1.9 seconds with a soft, feathered edge when the slide opens.
    - Each card shows the description on the left and the four driver ratings on a three-point scale on the right (for example, 3/3 Few buyers).
    - Future colours: arms race #B07548, boutique boom #3E7A53, recursive #7A58A6, music stops #A44848. The drivers box is #3A2718.
 3. **Map.** "Enterprise specialization is the most future-proof investment."
