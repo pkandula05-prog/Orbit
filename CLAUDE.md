@@ -58,9 +58,9 @@ The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover,
    - A competitive chart. Scale AI, Surge and AfterQuery sit close together on revenue concentration, slightly above Mercor.
    - Four tiles:
      1. Build an aggressive outbound go-to-market motion.
-     2. Turn model failures into proprietary infrastructure: "Every engagement shows us new failure modes. We add them to our library of evaluations, rubrics and training environments, without the customer’s data, so each new project starts further along." (The user chose the compounding framing; "without the customer’s data" keeps it consistent with tile 4.)
+     2. Turn model failures into proprietary infrastructure: "Every engagement adds the failure modes we find to our library of evaluations, rubrics and training environments, without the customer’s data, so each new project starts further along." (one sentence, at the user's request) (The user chose the compounding framing; "without the customer’s data" keeps it consistent with tile 4.)
      3. Land one bundle, then grow by workflow.
-     4. Keep each customer's data secure: "73% of executives name data privacy and security as their top AI risk¹, so we raise security in every sales conversation, starting with the first call."
+     4. Keep each customer's data secure: "73% of executives name data privacy and security as their top AI risk¹. Making security part of every sales conversation builds trust with buyers early." (the user kept the original wording)
 6. **90-day ask.** "Approve $2.85M to accelerate the enterprise pipeline in 90 days."
    - A cost table, $2.84M in total (see the model basis section). There is no closing line under it.
    - Three milestones, each with a target and a decision (from the user's table). Labels start with a capital letter, and there is no "Decision" label above the decision text:
