@@ -78,19 +78,22 @@ The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover,
 
 The deck now follows the user's own workbook (`AfterQuery_Market_Size__Model_Workbook.xlsx`, latest upload `4f852582-…`, Dec 16, which cut the bundle price from $3.5M to $3M; the one before, `69dcadb1-…`, cut commission from 8% to 5% of bookings). v4 changed only the Financial model tab: signings 0/1/4/5 in 2027 and 10/8/6/6 in 2028, customer success 2 → 4, marketing at least $0.05M a quarter, and 2028 formulas now use the E columns. Do not edit the user's workbook; read it only. Sections further down describe the older $3M model and are kept for history.
 
-- **Market sizing.** On the map cards, headline sizes are whole numbers: $2–3B for enterprise, $1–2B for data acquisition, $3–6B for RL, $96–250M for benchmarks and $120–360M for physical AI. The formula strips keep the decimals.
+- **Market sizing.** On the map cards, headline sizes are whole numbers: $2–5B for enterprise, $1–2B for data acquisition, $3–6B for RL, $96–250M for benchmarks and $120–360M for physical AI. The formula strips keep the decimals.
 
   | Area | Size |
   |---|---|
-  | Enterprise: Fortune 1000 × 50–60% deploying (KPMG) × $8–10M (a16z) × 45–55% no app layer | $1.8–3.3B |
+  | Enterprise (upload `ad2c4379-…`): Fortune 1000 × 50–60% deploying (KPMG) × $15–20M LLM spend per company (a16z) × 30–40% specialization share (illustrative assumption) | $2.25–4.8B (strip shows $2.3–4.8B) |
   | Data acquisition: sell rates 0.5/2/3% low, 1/4/6% high; 617–1,234 sellers; $828M–1.7B paid; ÷0.7 | $1.2–2.4B |
   | RL: $0.75–1B per lab (The Information) × 4–6 labs | $3–6B |
   | Benchmarks: labs 15–20 × 4–6 releases × 15–20 runs × 100 tasks (Mercor) × $500 (Epoch) = $45–120M; enterprises 1,000 × 45–55% × 2–4 × $25K = $23–55M; ÷0.7 | $96–250M |
   | Physical AI: 10M h × 4–6% × $30–40 × 10–15 companies | $120–360M |
 
   - Map sources are numbered [1]–[10] to match the workbook: Census, micro1/Polyshares/Spirit, The Information "Co-Workers" (Sep 16, 2025), Vals AI, Mercor APEX, Epoch AI, KPMG, LangChain, Goldman Sachs, a16z.
+  - The a16z article (read via a16z.news; a16z.com was blocked until the session moved to the personal "orbit" environment) gives average enterprise LLM spend of ~$4.5M → ~$7M over two years, expected ~$11.6M this year (+65%), and application spend of nearly $6M. It does not state $15–20M; that is the user's 2027 figure (in line with continued 30–65% growth from $11.6M). The old $8–10M "app spend" had no match in the article.
+  - The 30–40% share is the user's assumption. Supporting ceiling: Futurum press release, Feb 25, 2026 (AI infrastructure decision-makers at enterprises with $100M+ revenue; sample size not stated): fine-tuning 17.2% + domain-specific training 23.3% = 40.5% of "primary enterprise AI workloads" (the release calls it compute consumption in one place and the primary workload in others; not spend; respondents run their own hardware). Floor: our $3M bundle is 26% of $11.6M. Counter-evidence: a16z says enterprises moved away from fine-tuning; Menlo 2026 says Anthropic and OpenAI take 86% of enterprise LLM API spend.
+  - Slide 4 pricing bullet: "$3M fits within the $4.5–8M a year each company could spend on specialization³" ($15–20M × 30–40%).
 - **Model inputs.**
-  - Bundle: $3M, which fits within the $3.6–5.5M a customer spends on data and models ($8–10M × 45–55%); retainer: 5% of the price ($150K) with a 50% attach rate.
+  - Bundle: $3M, which fits within the $4.5–8M a year each company could spend on specialization ($15–20M × 30–40%); retainer: 5% of the price ($150K) with a 50% attach rate.
   - Retainers start at signing + 4 in the user's row 7.
   - Delivery is costed over a 2-quarter ongoing window: engineers $0.8M per active project-year, leads $0.06M (75% billable). That is about $1.13M a bundle, a 62% margin.
   - Sales leads 1 → 2, AEs 4 → 8, CS 4 → 6, platform engineers 4 → 8. R&D materials are $12K per R&D head.
