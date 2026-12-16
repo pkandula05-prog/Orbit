@@ -65,7 +65,7 @@ The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover,
    - Three milestones, each with a target and a decision (from the user's table). Labels start with a capital letter, and there is no "Decision" label above the decision text:
      - day 90: 2+ committed design partners. Decision: pause expansion if customers won't commit to paid engagements.
      - month 6: $230M+ qualified pipeline. Decision: reassess the go-to-market motion if qualified demand is materially below plan.
-     - initial deployments: 2–3× projected gross profit over acquisition cost. Decision: reprice or narrow the offering if the economics fall short. The model gives 3× ($2.37M ÷ $0.78M).
+     - initial deployments: 2–3× projected gross profit over acquisition cost. Decision: reprice or narrow the offering if the economics fall short. The model now gives 3.5× ($2.37M ÷ $0.68M), with commission at 5%.
 
 **Open items:**
 
@@ -76,7 +76,7 @@ The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover,
 
 ## Model basis now: the user's workbook v4 (Dec 16, 2026)
 
-The deck now follows the user's own workbook (`AfterQuery_Market_Size__Model_Workbook.xlsx`, latest upload `18cdbbf9-…`, Dec 16). v4 changed only the Financial model tab: signings 0/1/4/5 in 2027 and 10/8/6/6 in 2028, customer success 2 → 4, marketing at least $0.05M a quarter, and 2028 formulas now use the E columns. Do not edit the user's workbook; read it only. Sections further down describe the older $3M model and are kept for history.
+The deck now follows the user's own workbook (`AfterQuery_Market_Size__Model_Workbook.xlsx`, latest upload `69dcadb1-…`, Dec 16, which cut commission from 8% to 5% of bookings). v4 changed only the Financial model tab: signings 0/1/4/5 in 2027 and 10/8/6/6 in 2028, customer success 2 → 4, marketing at least $0.05M a quarter, and 2028 formulas now use the E columns. Do not edit the user's workbook; read it only. Sections further down describe the older $3M model and are kept for history.
 
 - **Market sizing.** On the map cards, headline sizes are whole numbers: $2–3B for enterprise, $1–2B for data acquisition, $3–6B for RL, $96–250M for benchmarks and $120–360M for physical AI. The formula strips keep the decimals.
 
@@ -100,13 +100,13 @@ The deck now follows the user's own workbook (`AfterQuery_Market_Size__Model_Wor
   |---|---|---|
   | Revenue | 18.4 | 101.0 |
   | Gross profit (margin) | 11.5 (62%) | 68.0 (67%) |
-  | Operating profit | (0.5) | 29.9 |
-  | S&M | 7.81 | 27.9 |
+  | Operating profit | 0.8 | 33.6 |
+  | S&M | 6.76 | 24.8 |
   | Collected | 17.5 | 87.6 |
-  | Spent | 18.9 | 71.1 |
+  | Spent | 17.6 | 67.3 |
 
   - Gross margin over the two years is 67%.
-  - Cash is lowest at $18.2M in Q2 2027, a draw of about $1.8M.
+  - Cash is lowest at $18.3M in Q2 2027, a draw of about $1.7M.
 - **90-day ask: $2.84M (titled $2.85M); the user confirmed keeping $2.85M with customer success.** Refined to the v4 model, which staffs 2 CS from Q1 2027.
   - Sales lead and 4 AEs: $1.40M.
   - Customer success, 2 at $200K: $0.40M.
@@ -115,7 +115,7 @@ The deck now follows the user's own workbook (`AfterQuery_Market_Size__Model_Wor
   - Lists: $0.04M.
   - Incentive pool: $0.05M.
   - Pipeline: $230M+ (unchanged; 10 signings in 2027).
-  - Return: $2.37M gross profit ÷ $0.78M cost to win ($7.81M ÷ 10) = 3×.
+  - Return: $2.37M gross profit ÷ $0.68M cost to win ($6.76M ÷ 10) = 3.5×. The slide target stays at the user's 2–3×.
 - **Full P&L table.** It mirrors the workbook rows, including the S&M and R&D detail lines, with FY columns after each year's quarters. Every cell was checked against the workbook. Rounding is half up, as in Excel.
 - **Mobile (≤760px).** A final override block at the end of the CSS handles the phone layout:
   - the cover subtitle wraps (its nowrap had widened the page to 1,412px);
