@@ -1236,11 +1236,13 @@ ol.msrc.scap li::before{content:counter(s) ". "}
 #f-title .title-date{margin-top:20px;font-size:22px;font-weight:500}
 #f-title .tsep{margin:0 14px;opacity:.7}
 #f-title .hero-band{margin-top:44px;height:450px}
-/* top menu chips */
-.chips{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);display:flex;gap:4px;z-index:6;padding:4px;border-radius:999px}
-.chips button{all:unset;cursor:pointer;font:500 15px var(--sans);color:var(--ink-2,#4A4038);padding:8px 16px;border-radius:999px;white-space:nowrap;transition:background .2s,color .2s}
-.chips button:hover{background:rgba(42,25,13,.07)}
-.chips button.on{background:#141210;color:#fff}
+/* top menu chips: one pill slides between them */
+.chips{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);display:flex;gap:2px;z-index:6;padding:3px;border-radius:999px}
+.chips .chip-ind{position:absolute;left:0;top:3px;bottom:3px;border-radius:999px;background:#141210;opacity:0;pointer-events:none;
+  transition:transform .45s cubic-bezier(.65,0,.35,1),width .45s cubic-bezier(.65,0,.35,1),opacity .3s}
+.chips button{all:unset;position:relative;z-index:1;cursor:pointer;font:500 13px var(--sans);color:var(--ink-2,#4A4038);padding:6px 13px;border-radius:999px;white-space:nowrap;transition:color .3s ease .22s,background .2s}
+.chips button:hover:not(.on){background:rgba(42,25,13,.06)}
+.chips button.on{color:#fff}
 .chips button:focus-visible{outline:2px solid #6B4A2E;outline-offset:2px}
 #sect,#hint{display:none!important}
 @media (max-width:760px){.chips{display:none}}
@@ -1411,7 +1413,7 @@ ol.msrc.scap li::before{content:counter(s) ". "}
   </filter>
 </svg>
 <nav class="chips" id="chips" aria-label="Slides">
-  <button type="button" data-i="0">Cover</button><button type="button" data-i="1">Market forces</button><button type="button" data-i="2">Opportunity</button><button type="button" data-i="3">Economics</button><button type="button" data-i="4">How we win</button><button type="button" data-i="5">Decision</button>
+  <span class="chip-ind" aria-hidden="true"></span>  <button type="button" data-i="0">Cover</button><button type="button" data-i="1">Market forces</button><button type="button" data-i="2">Opportunity</button><button type="button" data-i="3">Economics</button><button type="button" data-i="4">How we win</button><button type="button" data-i="5">Decision</button>
 </nav>
 <div class="hud" id="sect"><span id="label"></span></div>
 <div class="hud" id="nav">
@@ -1660,6 +1662,7 @@ ol.msrc.scap li::before{content:counter(s) ". "}
   }
   function setCam(c){const v=vp();
     world.style.transform=`translate(${v.w/2}px,${stage.clientHeight/2}px) scale(${c.s}) translate(${-c.cx}px,${-c.cy}px)`;
+    if(stage.classList.contains("moving"))return;
     // the glass catches light differently as the camera moves past it
     frames.forEach((f,i)=>{const t=Math.max(-1,Math.min(1,(fb[i].x+fb[i].w/2-c.cx)/(fb[i].w*1.6)));f.style.setProperty("--sx",(50+t*45).toFixed(1)+"%")})}
 
@@ -1692,6 +1695,7 @@ ol.msrc.scap li::before{content:counter(s) ". "}
   }
 
   const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+  const glide=t=>-(Math.cos(Math.PI*t)-1)/2;
   const clamp=t=>Math.max(0,Math.min(1,t));
   let idx=0, cur=null, raf=0, lastReal=0, pendingPlay=0;
 
@@ -1708,20 +1712,20 @@ ol.msrc.scap li::before{content:counter(s) ". "}
       const from={...cur};
       const lineMoves=Math.abs(to.rx-from.rx)>1;
       const camDist=Math.hypot(to.cx-from.cx,to.cy-from.cy)*Math.min(from.s,to.s);
-      const dur=lineMoves?Math.max(2200,Math.min(3800,1300+camDist*.7)):Math.max(700,Math.min(1200,600+camDist*.6));
+      const dur=lineMoves?Math.max(900,Math.min(1400,650+camDist*.25)):Math.max(550,Math.min(850,450+camDist*.3));
       const ls0=Math.log(from.s), ls1=Math.log(to.s), t0=performance.now();
-      const lineSpan=[0,.72], camSpan=lineMoves?[.12,1]:[0,1];
+      const lineSpan=[0,.8], camSpan=[0,1];
       stage.classList.add("moving");
       const tick=now=>{
         const t=Math.min(1,(now-t0)/dur);
         const el=lineMoves?ease(clamp(t/lineSpan[1])):1;
-        const ec=ease(clamp((t-camSpan[0])/(camSpan[1]-camSpan[0])));
+        const ec=glide(clamp((t-camSpan[0])/(camSpan[1]-camSpan[0])));
         cur={cx:from.cx+(to.cx-from.cx)*ec, cy:from.cy+(to.cy-from.cy)*ec, s:Math.exp(ls0+(ls1-ls0)*ec), rx:from.rx+(to.rx-from.rx)*el, sec:to.sec};
         setCam(cur); setReveal(cur.rx);
-        if(t<1)raf=requestAnimationFrame(tick);else stage.classList.remove("moving");
+        if(t<1)raf=requestAnimationFrame(tick);else{stage.classList.remove("moving");setCam(cur)}
       };
       raf=requestAnimationFrame(tick);
-      if(playEl)pendingPlay=setTimeout(()=>play(playEl),dur*(lineMoves?.72:.35));
+      if(playEl)pendingPlay=setTimeout(()=>play(playEl),dur*(lineMoves?.7:.35));
     }
     if(st.id==="*"){frames.forEach(f=>play(f));document.querySelectorAll(".ev").forEach(reveal)}
     stage.classList.toggle("overview",st.id==="*");
@@ -1855,7 +1859,11 @@ ol.msrc.scap li::before{content:counter(s) ". "}
 
   /* ---------- top menu chips ---------- */
   const chipEls=[...document.querySelectorAll("#chips button")];
-  window.__chips=i=>chipEls.forEach(b=>b.classList.toggle("on",+b.dataset.i===i));
+  const chipInd=document.querySelector("#chips .chip-ind");
+  window.__chips=i=>{let on=null;chipEls.forEach(b=>{const m=+b.dataset.i===i;b.classList.toggle("on",m);if(m)on=b});
+    if(on){chipInd.style.width=on.offsetWidth+"px";chipInd.style.transform=`translateX(${on.offsetLeft}px)`;chipInd.style.opacity=1}else chipInd.style.opacity=0};
+  addEventListener("resize",()=>window.__chips(idx));
+  if(document.fonts)document.fonts.ready.then(()=>window.__chips(idx));
   chipEls.forEach(b=>{b.addEventListener("click",e=>{e.stopPropagation();go(+b.dataset.i)});b.addEventListener("keydown",e=>e.stopPropagation())});
 
   /* ---------- boot: camera in place, then the threads sweep across the title ---------- */
