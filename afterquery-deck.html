@@ -1230,14 +1230,31 @@ ol.msrc.scap li::before{content:counter(s) ". "}
 #f-plan .msrcd{margin-top:8px}
 #f-win .msrcd{margin-top:6px}
 @media (max-width:760px){.frame .msrcd .msrc{position:static;margin-top:8px;box-shadow:none}}
+
+/* cover: subtitle and byline */
+#f-title .title-sub{margin:26px 0 0;font-family:var(--serif);font-size:30px;line-height:1.3;color:#3A2A1E;max-width:none;white-space:nowrap}
+#f-title .title-date{margin-top:20px;font-size:22px;font-weight:500}
+#f-title .tsep{margin:0 14px;opacity:.7}
+#f-title .hero-band{margin-top:44px;height:450px}
+/* top menu chips */
+.chips{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);display:flex;gap:4px;z-index:6;padding:4px;border-radius:999px}
+.chips button{all:unset;cursor:pointer;font:500 15px var(--sans);color:var(--ink-2,#4A4038);padding:8px 16px;border-radius:999px;white-space:nowrap;transition:background .2s,color .2s}
+.chips button:hover{background:rgba(42,25,13,.07)}
+.chips button.on{background:#141210;color:#fff}
+.chips button:focus-visible{outline:2px solid #6B4A2E;outline-offset:2px}
+#sect,#hint{display:none!important}
+@media (max-width:760px){.chips{display:none}}
+/* frosted glass, a touch thinner so the threads show faintly */
+.frame{background:linear-gradient(140deg,rgba(255,254,251,.62),rgba(250,248,243,.5) 45%,rgba(253,251,247,.56))}
 </style>
 
 <div id="hint">Press → or space to follow the threads, drag to look around, or press O for the overview</div>
 <div id="stage"><div id="world">
 
   <section class="frame" id="f-title" style="left:0;top:0;width:1600px;height:900px">
-    <h1 style="max-width:1250px" data-a>AfterQuery investment proposal</h1>
-    <p class="title-date" data-a>December 2026</p>
+    <h1 style="max-width:1250px" data-a>AfterQuery Investment Proposal</h1>
+    <p class="title-sub" data-a>Invest in enterprise specialization. Approve up to $2.5M in annual commitments during the first 90 days.</p>
+    <p class="title-date" data-a>Praneeth Kandula<span class="tsep">/</span>December 2026</p>
     <div class="grain hero-band" data-g="umber" data-t="silk" data-seed="7"></div>
   </section>
 
@@ -1393,6 +1410,9 @@ ol.msrc.scap li::before{content:counter(s) ". "}
     <feComposite in="SourceGraphic" in2="m" operator="in"/>
   </filter>
 </svg>
+<nav class="chips" id="chips" aria-label="Slides">
+  <button type="button" data-i="0">Cover</button><button type="button" data-i="1">Market forces</button><button type="button" data-i="2">Opportunity</button><button type="button" data-i="3">Economics</button><button type="button" data-i="4">How we win</button><button type="button" data-i="5">Decision</button>
+</nav>
 <div class="hud" id="sect"><span id="label"></span></div>
 <div class="hud" id="nav">
   <button class="btn" id="b-over">Overview</button>
@@ -1626,14 +1646,14 @@ ol.msrc.scap li::before{content:counter(s) ". "}
     ["f-plan","The plan"],["f-win","How we win"],["f-ask","The 90-day ask"],["*","The whole path"]
   ].map(([id,s])=>{const el=id==="*"?null:document.getElementById(id);return {id,s,el,sec:el?fi(el.closest(".frame").id):frames.length-1}});
 
-  function vp(){return {w:stage.clientWidth,h:stage.clientHeight-128}}
+  function vp(){return {w:stage.clientWidth,h:stage.clientHeight-100}}
   function target(st){
     let b;
     if(st.id==="*"){
       let ax=1e9,ay=1e9,bx=-1e9,by=-1e9;fb.forEach(q=>{ax=Math.min(ax,q.x);ay=Math.min(ay,q.y);bx=Math.max(bx,q.x+q.w);by=Math.max(by,q.y+q.h)});
       b={x:X0-40,y:ay-80,w:X1-X0+80,h:by-ay+160};
     } else if(st.el.classList.contains("frame")){
-      const q=box(st.el); b={x:q.x-80,y:q.y-50,w:q.w+160,h:q.h+100};
+      const q=box(st.el); b={x:q.x-28,y:q.y-14,w:q.w+56,h:q.h+28};
     } else { const q=box(st.el); b={x:q.x-50,y:q.y-50,w:q.w+100,h:q.h+100} }
     const v=vp(), s=Math.min(v.w/b.w,v.h/b.h);
     return {cx:b.x+b.w/2, cy:b.y+b.h/2, s, rx:st.id==="*"?X1:stops[st.sec], sec:st.sec};
@@ -1705,7 +1725,7 @@ ol.msrc.scap li::before{content:counter(s) ". "}
     }
     if(st.id==="*"){frames.forEach(f=>play(f));document.querySelectorAll(".ev").forEach(reveal)}
     stage.classList.toggle("overview",st.id==="*");
-    document.getElementById("count").textContent=`${idx+1} / ${STEPS.length}`;
+    document.getElementById("count").textContent=`${idx+1} / ${STEPS.length}`;if(window.__chips)window.__chips(idx);
     document.getElementById("label").textContent=st.s;
     try{localStorage.setItem("aq-case-step",idx)}catch(e){}
   }
@@ -1833,12 +1853,17 @@ ol.msrc.scap li::before{content:counter(s) ". "}
     });
   });
 
+  /* ---------- top menu chips ---------- */
+  const chipEls=[...document.querySelectorAll("#chips button")];
+  window.__chips=i=>chipEls.forEach(b=>b.classList.toggle("on",+b.dataset.i===i));
+  chipEls.forEach(b=>{b.addEventListener("click",e=>{e.stopPropagation();go(+b.dataset.i)});b.addEventListener("keydown",e=>e.stopPropagation())});
+
   /* ---------- boot: camera in place, then the threads sweep across the title ---------- */
   let start=0;try{start=+localStorage.getItem("aq-case-step")||0}catch(e){}
   if(start>0){go(start,true)}
   else{
     idx=0; const to=target(STEPS[0]); cur={...to,rx:X0}; setCam(cur); setReveal(X0); play(frames[0]);
-    document.getElementById("count").textContent=`1 / ${STEPS.length}`;
+    document.getElementById("count").textContent=`1 / ${STEPS.length}`;window.__chips(0);
     document.getElementById("label").textContent=STEPS[0].s;
     if(reduce){cur.rx=to.rx;setReveal(to.rx)}
     else{const t0=performance.now()+300,dur=2000;

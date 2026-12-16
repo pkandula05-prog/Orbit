@@ -25,7 +25,7 @@ This is an onsite case for a Strategic Finance Lead role at AfterQuery, an AI tr
 
 - Every figure is sourced or labelled as our assumption. Nothing is made up.
 - Slides are 1600×900 frames, light mode only.
-- Sentence case everywhere; no all-caps.
+- Sentence case everywhere except the cover title, which is title case; no all-caps.
 - No blue anywhere, including input cells in the workbook. The workbook marks inputs with brown bold text on a beige fill.
 - The palette is warm browns and umber, with green (#2E7A50) for gross profit and red (#9C4532) for negatives.
 - Boxes use outlines, not heavy top borders.
@@ -35,10 +35,10 @@ This is an onsite case for a Strategic Finance Lead role at AfterQuery, an AI tr
 
 ## The deck (slide by slide)
 
-The slides sit 600px apart on one horizontal path. Each "Sources" toggle opens its list in place, and the slide grows to fit it.
+The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover, Market forces, Opportunity, Economics, How we win, Decision) jump to each slide, and the bottom-left slide label is hidden. The camera fits each slide closely, and the frosted glass is thin enough that the threads show faintly. Each "Sources" toggle opens its list in place, and the slide grows to fit it.
 
 
-1. **Title.** "AfterQuery investment proposal", December 2026, with a gradient band and no text in it.
+1. **Cover.** "AfterQuery Investment Proposal" in title case, the subtitle "Invest in enterprise specialization. Approve up to $2.5M in annual commitments during the first 90 days.", the byline "Praneeth Kandula / December 2026", and a gradient band with no text in it.
 2. **Futures.** "Four key drivers shape the future of the AI data market."
    - A dark box lists the four drivers: outsourcing, specialization, human judgment and expert willingness.
    - A grainy chevron arrow of 9 bars leads to four futures with odds: arms race 50%, boutique boom 30%, recursive self-improvement 15%, music stops 5%.
