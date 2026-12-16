@@ -512,7 +512,9 @@ ol.msrc.scap li::before{content:counter(s) ". "}
 #f-fut .fsk .fcrit li i{grid-row:span 2;align-self:start;font-family:var(--serif);font-style:normal;font-size:35px;line-height:1;color:#E2CDB0}
 #f-fut .fsk .fcrit li b{font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.1;color:#FAF3E8}
 #f-fut .fsk .fcrit li span{font-size:16px;line-height:1.45;color:#EADFD1;opacity:1}
-#f-fut .fsank{position:absolute;left:0;top:0;width:1432px;height:643px;overflow:visible;pointer-events:none}
+#f-fut .fsank{position:absolute;left:0;top:0;width:1432px;height:643px;overflow:visible;pointer-events:none;z-index:0}
+#f-fut .fsk .fcrit{z-index:2}
+#f-fut .frows{z-index:1}
 #f-fut .frows{position:absolute;left:558px;top:0;width:874px;height:643px;display:flex;flex-direction:column;gap:10px}
 #f-fut .fr{height:153px;flex:none;box-sizing:border-box;display:flex;align-items:center;gap:27px;padding:0 30px 0 27px;border:1px solid #E4DDD1;border-radius:13px;background:#FCFBF8;box-shadow:none}
 #f-fut .fr::before{display:none}
@@ -1063,7 +1065,9 @@ ol.msrc.scap li::before{content:counter(s) ". "}
     let y=top;
     rows.forEach((r,i)=>{
       const c=getComputedStyle(r).getPropertyValue("--c").trim(), h=span*ps[i]/tot, a0=y, a1=y+h; y=a1;
-      const b0=i*(cardH+gap), b1=b0+h;
+      let b0=i*(cardH+gap);
+      if(i>=2){const t=r.querySelector("h3"),rb=r.getBoundingClientRect(),tb=t.getBoundingClientRect(),sc=rb.height/r.offsetHeight||1;b0+=(tb.top-rb.top+tb.height/2)/sc-h/2}
+      const b1=b0+h;
       grad("fg"+i,c,[[0,tan,.32],[.18,tan,.3],[1,c,.3]]);
       grad("fs"+i,c,[[0,tan,.85],[.18,tan,.85],[.75,c,.95],[1,c,1]]);
       g.appendChild(el("path",{d:`M${x0} ${a0} H${xs} C${xm} ${a0} ${xm} ${b0} ${x1} ${b0} V${b1} C${xm} ${b1} ${xm} ${a1} ${xs} ${a1} H${x0} Z`,fill:`url(#fg${i})`}));
