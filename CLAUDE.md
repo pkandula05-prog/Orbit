@@ -53,7 +53,7 @@ The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover,
    - Four key-assumption boxes on the left: customer, product, pricing, and cost and cash.
    - Three quarterly charts on the right: revenue, gross profit, and cash collected against cash spent with the net.
    - A "Full P&L" toggle shows the quarterly P&L table.
-5. **How we win.** "Everyone is heading for the same ground, but we can win it first."
+5. **How we win.** "Competitors are closing in, so what we decide now shapes who wins." (The user wants the point to be the decisions made now, not timing.)
    - A competitive chart. Scale AI, Surge and AfterQuery sit close together on revenue concentration, slightly above Mercor.
    - Four tiles:
      1. Build an aggressive outbound go-to-market motion.
