@@ -39,7 +39,7 @@ This is an onsite case for a Strategic Finance Lead role at AfterQuery, an AI tr
 The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover, Market forces, Opportunity, Economics, How we win, Decision) jump to each slide, and the bottom-left slide label is hidden. Every slide has a page number in the bottom-right corner. The arrow keys always move the slides, even after clicking a button or the chart. Slide moves take about 0.7 to 1 second and content fades in over about 0.8 seconds, each item about 80ms after the last, rising 14px. The camera fits each slide closely, and the frosted glass is thin enough that the threads show faintly. Each "Sources" toggle opens its list in place, and the slide grows to fit it.
 
 
-1. **Cover.** "AfterQuery Investment Proposal" in title case, the subtitle "Invest in enterprise specialization. Approve up to $3.25M in annual commitments during the first 90 days.", the byline "Praneeth Kandula / December 2026", and a gradient band with no text in it.
+1. **Cover.** "AfterQuery Investment Proposal" in title case, the subtitle "Invest in enterprise specialization. Approve up to $2.5M in annual commitments during the first 90 days.", the byline "Praneeth Kandula / December 2026", and a gradient band with no text in it.
 2. **Futures.** "Four key drivers shape the future of the AI data market."
    - A dark box on the left lists the four drivers: outsourcing, specialization, human judgment and expert willingness.
    - A shared-trunk sankey (from the "Sankey 2 · Shared trunk" reference, at 5/6 scale) leaves the box as one trunk and splits into four future cards. Each branch's width shows the probability: arms race 50%, boutique boom 30%, recursive self-improvement 15%, music stops 5%. The top two branches end level with the top of their cards; the bottom two (recursive and music stops) are centred on their card titles. The sankey sits behind the drivers box. The sankey draws in from left to right over about 1.9 seconds with a soft, feathered edge when the slide opens.
@@ -60,7 +60,7 @@ The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover,
      2. Prove the return, then turn it into a case study.
      3. Land one bundle, then grow by workflow.
      4. Keep each customer's data secure. 73% of executives name data privacy and security as their top AI risk.
-6. **90-day ask.** "Approve $3.25M to accelerate the enterprise pipeline in 90 days."
+6. **90-day ask.** "Approve $2.5M to accelerate the enterprise pipeline in 90 days."
    - A cost table, $2.44M in total (see below). There is no closing line under it.
    - Three milestones:
      - $230M+ qualified pipeline by month six;
@@ -78,7 +78,7 @@ The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover,
 
 The deck now follows the user's own workbook (`test-excel_3.xlsx`, uploaded Dec 16). Do not edit the user's workbook; read it only. Sections further down describe the older $3M model and are kept for history.
 
-- **Market sizing.**
+- **Market sizing.** On the map cards, headline sizes are whole numbers: $1–2B for enterprise, $1–2B for data acquisition, $3–6B for RL, $96–250M for benchmarks and $120–360M for physical AI. The formula strips keep the decimals.
 
   | Area | Size |
   |---|---|
@@ -107,9 +107,9 @@ The deck now follows the user's own workbook (`test-excel_3.xlsx`, uploaded Dec 
 
   - Gross margin over the two years is 67%.
   - Cash is lowest at $17.6M in Q3 2027, a draw of about $2.4M.
-- **90-day ask: $3.24M (titled $3.25M).**
+- **90-day ask: $2.44M (titled $2.5M); the user chose to hold at $2.5M.**
   - Sales lead and 4 AEs: $1.40M.
-  - 4 FDEs at $400K: $1.60M (2 bundles × 3 ÷ 1.5).
+  - 2 FDEs at $400K: $0.80M, hired in month one. 2 more join as the first bundles kick off; the model needs 4 in Q1 2027 (2 bundles × 3 ÷ 1.5).
   - Conferences: $0.15M.
   - Lists: $0.04M.
   - Incentive pool: $0.05M.
