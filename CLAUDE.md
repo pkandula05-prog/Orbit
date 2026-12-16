@@ -76,13 +76,13 @@ The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover,
 
 ## Model basis now: the user's workbook v3 (Dec 16, 2026)
 
-The deck now follows the user's own workbook (`test-excel_3.xlsx`, uploaded Dec 16). Do not edit the user's workbook; read it only. Sections further down describe the older $3M model and are kept for history.
+The deck now follows the user's own workbook (`AfterQuery_Market_Size__Model_Workbook.xlsx`, uploaded Dec 16; it replaced `test-excel_3.xlsx` and dropped the 90-day tab). Do not edit the user's workbook; read it only. Sections further down describe the older $3M model and are kept for history.
 
-- **Market sizing.** On the map cards, headline sizes are whole numbers: $1–2B for enterprise, $1–2B for data acquisition, $3–6B for RL, $96–250M for benchmarks and $120–360M for physical AI. The formula strips keep the decimals.
+- **Market sizing.** On the map cards, headline sizes are whole numbers: $2–3B for enterprise, $1–2B for data acquisition, $3–6B for RL, $96–250M for benchmarks and $120–360M for physical AI. The formula strips keep the decimals.
 
   | Area | Size |
   |---|---|
-  | Enterprise: 1,000 largest × 45–55% deploying (KPMG) × $6–8M (a16z) × 40–50% no app layer | $1.1–2.2B |
+  | Enterprise: Fortune 1000 × 50–60% deploying (KPMG) × $8–10M (a16z) × 45–55% no app layer | $1.8–3.3B |
   | Data acquisition: sell rates 0.5/2/3% low, 1/4/6% high; 617–1,234 sellers; $828M–1.7B paid; ÷0.7 | $1.2–2.4B |
   | RL: $0.75–1B per lab (The Information) × 4–6 labs | $3–6B |
   | Benchmarks: labs 15–20 × 4–6 releases × 15–20 runs × 100 tasks (Mercor) × $500 (Epoch) = $45–120M; enterprises 1,000 × 45–55% × 2–4 × $25K = $23–55M; ÷0.7 | $96–250M |
@@ -90,7 +90,7 @@ The deck now follows the user's own workbook (`test-excel_3.xlsx`, uploaded Dec 
 
   - Map sources are numbered [1]–[10] to match the workbook: Census, micro1/Polyshares/Spirit, The Information "Co-Workers" (Sep 16, 2025), Vals AI, Mercor APEX, Epoch AI, KPMG, LangChain, Goldman Sachs, a16z.
 - **Model inputs.**
-  - Bundle: $3.5M; retainer: 5% of the price ($175K) with a 50% attach rate.
+  - Bundle: $3.5M, which fits within the $3.6–5.5M a customer spends on data and models ($8–10M × 45–55%); retainer: 5% of the price ($175K) with a 50% attach rate.
   - Retainers start at signing + 4 in the user's row 7.
   - Delivery is costed over a 2-quarter ongoing window: engineers $0.8M per active project-year, leads $0.06M (75% billable). That is about $1.13M a bundle, a 67% margin.
   - Sales leads 1 → 2, AEs 4 → 8, CS 4 → 6, platform engineers 4 → 8. R&D materials are $12K per R&D head.
