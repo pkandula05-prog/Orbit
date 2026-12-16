@@ -152,7 +152,7 @@ Plan slide sources: KPMG; PwC, "2026 AI Performance Study," Apr 13, 2026 (1,217 
 - **G&A:** 20% of sales and marketing plus R&D.
 - **Cash:**
   - Starting cash is $20M.
-  - 50% of the bundle price is billed at signing and 50% the quarter after delivery ends (signing quarter + 3).
+  - 50% of the bundle price is paid at kickoff, before work starts (the model's "signing" quarter is the quarter the deal is paid and kicked off), and 50% the quarter after delivery ends (signing quarter + 3). Delivery ends mid-quarter, so that is about 3 months after delivery, which matches what a current AQ contact (Song) said about existing clients. The user chose to keep this timing; delaying the final payment by half a quarter would raise the draw from $3.6M to $5.1M.
   - Retainers are collected a quarter in arrears.
 - **Team:**
   - account executives + customer success + platform engineers + 2 (R&D lead and sales lead);
