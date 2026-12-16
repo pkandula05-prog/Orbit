@@ -35,15 +35,15 @@ This is an onsite case for a Strategic Finance Lead role at AfterQuery, an AI tr
 
 ## The deck (slide by slide)
 
-The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover, Market forces, Opportunity, Economics, How we win, Decision) jump to each slide, and the bottom-left slide label is hidden. Every slide has a page number in the bottom-right corner. The arrow keys always move the slides, even after clicking a button or the chart. The camera fits each slide closely, and the frosted glass is thin enough that the threads show faintly. Each "Sources" toggle opens its list in place, and the slide grows to fit it.
+The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover, Market forces, Opportunity, Economics, How we win, Decision) jump to each slide, and the bottom-left slide label is hidden. Every slide has a page number in the bottom-right corner. The arrow keys always move the slides, even after clicking a button or the chart. Slide moves take about 0.7 to 1 second and content fades in quickly. The camera fits each slide closely, and the frosted glass is thin enough that the threads show faintly. Each "Sources" toggle opens its list in place, and the slide grows to fit it.
 
 
 1. **Cover.** "AfterQuery Investment Proposal" in title case, the subtitle "Invest in enterprise specialization. Approve up to $2.5M in annual commitments during the first 90 days.", the byline "Praneeth Kandula / December 2026", and a gradient band with no text in it.
 2. **Futures.** "Four key drivers shape the future of the AI data market."
    - A dark box on the left lists the four drivers: outsourcing, specialization, human judgment and expert willingness.
-   - A sankey feeds the box into four future cards. Each branch's width shows the probability: arms race 50%, boutique boom 30%, recursive self-improvement 15%, music stops 5%. The gradients are soft and mostly transparent.
+   - A shared-trunk sankey (from the "Sankey 2 · Shared trunk" reference, at 5/6 scale) leaves the box as one trunk and splits into four future cards. Each branch's width shows the probability: arms race 50%, boutique boom 30%, recursive self-improvement 15%, music stops 5%. It draws in from left to right when the slide opens.
    - Each card shows the description on the left and the four driver ratings on a three-point scale on the right (for example, 3/3 Few buyers).
-   - Future colours: arms race #B0622F, boutique boom #2E7A50, recursive #7A4E96, music stops #A8434A.
+   - Future colours: arms race #B07548, boutique boom #3E7A53, recursive #7A58A6, music stops #A44848. The drivers box is #3A2718.
 3. **Map.** "Enterprise specialization is the most future-proof investment."
    - The enterprise specialization card sits on the left, lightly highlighted. It shows how the area fares in each future: Solid, Strong, Mixed, Solid.
    - The other four areas sit in a 2×2 grid on the right: data acquisition, RL environments, benchmarks and physical AI.

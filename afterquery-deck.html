@@ -98,7 +98,7 @@ svg text{font-family:var(--mono)}
 table{border-collapse:collapse;width:100%;font-size:21px}
 td,th{border-bottom:1px solid var(--rule);padding:14px 10px;text-align:left;vertical-align:top;line-height:1.4}
 th{font-family:var(--sans);font-weight:400;font-size:16px;color:var(--ink-3)}
-.play [data-a]{animation:rise .75s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:calc(var(--i,0)*110ms + 150ms)}
+.play [data-a]{animation:rise .45s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:calc(var(--i,0)*55ms + 60ms)}
 @keyframes rise{from{opacity:0;transform:translateY(26px)}}
 @keyframes draw{from{stroke-dashoffset:1}}
 @keyframes pop{from{transform:scale(0)}}
@@ -154,7 +154,7 @@ h3{font-size:20px}
 .msrc{margin:10px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:40px;font-size:12.5px;line-height:1.45;color:var(--ink-3);counter-reset:s}
 .msrc li{break-inside:avoid;margin-bottom:2px;counter-increment:s}
 .msrc li::before{content:counter(s) ". ";font-family:var(--mono)}
-.play .mcard .fd{animation:pop .45s cubic-bezier(.3,1.6,.5,1) backwards;animation-delay:calc(var(--i,0)*110ms + 900ms + var(--j,0)*80ms)}
+.play .mcard .fd{animation:pop .45s cubic-bezier(.3,1.6,.5,1) backwards;animation-delay:calc(var(--i,0)*55ms + 450ms + var(--j,0)*45ms)}
 .frame.pending .mcard .fd{transform:scale(0)}
 @media (max-width:760px){
 .mcard{grid-row:auto;display:flex;flex-direction:column;padding:6px 18px 8px}
@@ -338,14 +338,6 @@ h3{font-size:20px}
 ol.msrc.scap{display:flex;flex-wrap:wrap;gap:4px 22px;padding:0;list-style:none;counter-reset:s}
 ol.msrc.scap li{counter-increment:s;font-size:12.5px}
 ol.msrc.scap li::before{content:counter(s) ". "}
-.fwrap2{display:grid;grid-template-columns:400px minmax(0,1fr);gap:28px;margin-top:26px}
-.fwrap2 .fcrit{padding-top:12px}
-.fwrap2 .fcrit .plab{font-size:15px}
-.fwrap2 .fcrit ol{gap:10px}
-.fwrap2 .fcrit li{padding:14px 18px;grid-template-columns:34px 1fr;column-gap:10px;gap:4px}
-.fwrap2 .fcrit li i{font-size:32px}
-.fwrap2 .fcrit li b{font-size:22px}
-.fwrap2 .fcrit li span{font-size:15px;line-height:1.4}
 .w2grid{display:grid;grid-template-columns:640px minmax(0,1fr);gap:40px;margin-top:22px;align-items:start}
 .w2map svg{display:block;width:100%;height:auto}
 .w2list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
@@ -366,59 +358,11 @@ ol.msrc.scap li::before{content:counter(s) ". "}
 #f-ask .atile span{font-size:19px}
 #f-ask .atile small{font-size:14px}
 @media (max-width:760px){
-.fwrap2,.w2grid{grid-template-columns:1fr}
+.w2grid{grid-template-columns:1fr}
 .frame.slide h2{font-size:30px}
 }
-.fwrap2 .fcrit{position:relative;background:var(--brown);border-top:0;border-radius:16px;padding:20px 22px 18px;color:var(--paper)}
-.fwrap2 .fcrit .plab{color:var(--paper);font-size:16px;opacity:.85;margin-bottom:12px}
-.fwrap2 .fcrit ol{gap:0}
-.fwrap2 .fcrit li{background:transparent;border-radius:0;border-top:1px solid rgba(255,255,255,.18);padding:14px 0}
-.fwrap2 .fcrit li:first-child{border-top:0;padding-top:4px}
-.fwrap2 .fcrit li i{color:#E2C9A6;font-size:38px}
-.fwrap2 .fcrit li b{color:var(--paper);font-size:24px}
-.fwrap2 .fcrit li span{color:var(--paper);opacity:.8}
-.fwrap2 .fcrit::after{content:"";position:absolute;right:-21px;top:50%;width:0;height:0;border-top:16px solid transparent;border-bottom:16px solid transparent;border-left:14px solid var(--brown);transform:translateY(-50%)}
-@media (max-width:760px){
-.fwrap2 .fcrit::after{display:none}
-}
 #f-fut{display:flex;flex-direction:column}
-#f-fut .fwrap2{flex:1;min-height:0}
-.fwrap2 .fcrit ol{justify-content:space-around}
-.fwrap2 .fcrit li b{font-size:26px}
-.fwrap2 .fcrit li span{font-size:16px}
-#f-fut .fwrap2{gap:46px}
-.fwrap2 .fcrit::after{border:0;transform:none;top:0;bottom:0;right:-46px;width:62px;height:auto;z-index:0;pointer-events:none;
-  border-radius:0 16px 16px 0;
-  background:
-    repeating-linear-gradient(90deg,rgba(255,236,210,0) 0 18px,rgba(255,236,210,.28) 26px,rgba(255,236,210,0) 34px 44px),
-    linear-gradient(90deg,var(--brown) 0%,color-mix(in srgb,var(--brown) 55%,transparent) 40%,color-mix(in srgb,var(--brown) 12%,transparent) 80%,transparent 100%);
-  -webkit-mask:linear-gradient(90deg,#000 0%,#000 55%,transparent 100%);mask:linear-gradient(90deg,#000 0%,#000 55%,transparent 100%);
-  animation:fflow 2.6s linear infinite}
-@keyframes fflow{from{background-position:0 0,0 0}to{background-position:44px 0,0 0}}
-@media (prefers-reduced-motion:reduce){
-.fwrap2 .fcrit::after{animation:none}
-}
-@media (max-width:760px){
-#f-fut .fwrap2{gap:18px}
-.fwrap2 .fcrit::after{display:none}
-}
-.fwrap2 .fcrit::after{background:
-    repeating-linear-gradient(90deg,rgba(255,236,210,0) 0 16px,rgba(255,236,210,.45) 22px,rgba(255,236,210,0) 28px 44px),
-    linear-gradient(90deg,var(--brown) 0%,color-mix(in srgb,var(--brown) 55%,transparent) 40%,color-mix(in srgb,var(--brown) 12%,transparent) 80%,transparent 100%)}
-#f-fut .fwrap2{grid-template-columns:390px minmax(0,1fr);gap:96px}
-.fwrap2 .fcrit::after{animation:none;right:-97px;width:98px;top:0;bottom:0;border-radius:0;z-index:0;
-  background-color:var(--brown);
-  background-image:var(--noise,none),linear-gradient(90deg,var(--brown) 0%,color-mix(in srgb,var(--brown) 60%,#fff) 45%,color-mix(in srgb,var(--brown) 18%,#fff) 80%,#fff 100%);
-  background-blend-mode:overlay,normal;background-size:auto,100% 100%;
-  -webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'><path d='M0 0 C48 0 52 33 100 38 L100 62 C52 67 48 100 0 100 Z' fill='black'/></svg>") 0 0/100% 100% no-repeat;
-  mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'><path d='M0 0 C48 0 52 33 100 38 L100 62 C52 67 48 100 0 100 Z' fill='black'/></svg>") 0 0/100% 100% no-repeat}
-.fwrap2 .fcrit{border-radius:16px 0 0 16px}
-.fwrap2 .fcrit{border-radius:16px}
-.fwrap2 .fcrit::after{right:-97px;
-  background-color:#B89574;
-  background-image:var(--noise,none),linear-gradient(90deg,#B08A66 0%,#CDB194 35%,#E8DCCD 70%,#fff 100%);
-  -webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'><path d='M0 3 C6 28 30 41 100 44 L100 56 C30 59 6 72 0 97 Z' fill='black'/></svg>") 0 0/100% 100% no-repeat;
-  mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'><path d='M0 3 C6 28 30 41 100 44 L100 56 C30 59 6 72 0 97 Z' fill='black'/></svg>") 0 0/100% 100% no-repeat}
+
 #f-map[data-min] h2{font-size:52px;line-height:1.1}
 #f-map[data-min] .mfoot{margin-top:14px}
 #f-map[data-min] .msrc{display:flex;flex-wrap:wrap;gap:3px 20px;margin-top:8px;padding:0;list-style:none;counter-reset:s;columns:auto}
@@ -447,13 +391,6 @@ ol.msrc.scap li::before{content:counter(s) ". "}
 #f-plan{padding-top:56px!important;padding-bottom:40px!important}
 #f-plan h2{font-size:44px}
 #f-plan .msrc{margin-top:14px}
-.fwrap2 .fcrit::after{right:-88px;width:80px;top:50%;bottom:auto;height:150px;margin-top:-75px;
-  background-color:transparent;background-blend-mode:normal;
-  background-image:linear-gradient(90deg,#B08A66 0%,#CDB194 55%,#E8DCCD 100%);background-size:100% 100%;
-  -webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'><path d='M0 30 H52 V0 L100 50 L52 100 V70 H0 Z' fill='black'/></svg>") 0 0/100% 100% no-repeat;
-  mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'><path d='M0 30 H52 V0 L100 50 L52 100 V70 H0 Z' fill='black'/></svg>") 0 0/100% 100% no-repeat}
-.fwrap2 .fcrit::after{display:none!important}
-
 #f-map .mcards2 .mcard.pick{background:color-mix(in srgb,var(--row) 40%,#fff);box-shadow:0 0 0 1px color-mix(in srgb,var(--ink) 22%,transparent),0 10px 28px -12px rgba(40,30,20,.28)}
 #f-map .mhead2 h2{white-space:nowrap;min-width:0}
 #f-map .mhead2 .mtog{position:absolute;top:46px;right:84px;white-space:nowrap}
@@ -567,36 +504,48 @@ ol.msrc.scap li::before{content:counter(s) ". "}
 .chips{display:none}
 }
 .frame{background:linear-gradient(140deg,rgba(255,254,251,.62),rgba(250,248,243,.5) 45%,rgba(253,251,247,.56))}
-#f-fut .fsk{display:grid;grid-template-columns:372px 150px 1fr;gap:0;align-items:stretch;margin-top:34px;height:620px}
-#f-fut .fsk .fcrit{padding:22px 26px 18px}
-#f-fut .fsk .fcrit li{padding:16px 0}
-#f-fut .fsank{width:100%;height:100%;overflow:visible}
-#f-fut .frows{display:flex;flex-direction:column;gap:12px;min-width:0}
-#f-fut .fr{flex:1;display:grid;grid-template-columns:1fr 1px 372px;column-gap:22px;align-items:center;padding:16px 24px;border-radius:14px;
-  background:rgba(255,254,251,.78);box-shadow:0 0 0 1px color-mix(in srgb,var(--c) 32%,transparent)}
-#f-fut .fr::before{content:"";grid-column:2;grid-row:1;align-self:stretch;background:var(--rule)}
-#f-fut .fr-m{grid-column:1;grid-row:1;min-width:0}
-#f-fut .fr .hd{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
-#f-fut .fr h3{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.15;margin:0;color:var(--ink)}
-#f-fut .fr .hd b{font-family:var(--serif);font-weight:400;font-size:32px;line-height:1;color:var(--c)}
-#f-fut .fr p{margin:8px 0 0;font-size:15px;line-height:1.42;color:var(--ink-2)}
-#f-fut .fr-t{grid-column:3;grid-row:1;display:grid;gap:7px}
-#f-fut .fr-t .r{display:grid;grid-template-columns:142px 58px 34px 1fr;align-items:center;font-size:14px}
-#f-fut .fr-t .k{color:var(--ink-3)}
-#f-fut .fr-t .m{display:flex;gap:3px}
-#f-fut .fr-t .m i{width:16px;height:5px;border-radius:1px;background:#E4DED5}
-#f-fut .fr-t .m i.on{background:var(--c)}
-#f-fut .fr-t .n{font-family:var(--mono);font-size:13px;color:var(--c)}
-#f-fut .fr-t .w{color:var(--ink);font-weight:500}
-#f-fut .scap{margin-top:16px;font-size:14px}
-#f-fut.pending .fsank path{opacity:0}
-#f-fut .fsank path{transition:opacity .9s ease;transition-delay:calc(.25s + var(--k)*.12s)}
-@media (max-width:760px){
-#f-fut .fsk{display:flex;flex-direction:column;height:auto;gap:12px}
-#f-fut .fsank{display:none}
-#f-fut .fr{grid-template-columns:1fr}
+#f-fut .fsk{position:absolute;left:84px;top:178px;width:1432px;height:643px;margin:0}
+#f-fut .fsk .fcrit{position:absolute;left:0;top:0;width:367px;height:643px;box-sizing:border-box;padding:7px 27px;border-radius:13px;background:#3A2718;color:#FAF3E8}
+#f-fut .fsk .fcrit ol{height:100%;display:flex;flex-direction:column;justify-content:stretch;gap:0}
+#f-fut .fsk .fcrit li{flex:1;display:grid;grid-template-columns:28px 1fr;column-gap:13px;row-gap:7px;align-content:center;padding:0;border-top:1px solid rgba(255,255,255,.14);background:none}
+#f-fut .fsk .fcrit li:first-child{border-top:0}
+#f-fut .fsk .fcrit li i{grid-row:span 2;align-self:start;font-family:var(--serif);font-style:normal;font-size:35px;line-height:1;color:#E2CDB0}
+#f-fut .fsk .fcrit li b{font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.1;color:#FAF3E8}
+#f-fut .fsk .fcrit li span{font-size:16px;line-height:1.45;color:#EADFD1;opacity:1}
+#f-fut .fsank{position:absolute;left:0;top:0;width:1432px;height:643px;overflow:visible;pointer-events:none}
+#f-fut .frows{position:absolute;left:558px;top:0;width:874px;height:643px;display:flex;flex-direction:column;gap:10px}
+#f-fut .fr{height:153px;flex:none;box-sizing:border-box;display:flex;align-items:center;gap:27px;padding:0 30px 0 27px;border:1px solid #E4DDD1;border-radius:13px;background:#FCFBF8;box-shadow:none}
 #f-fut .fr::before{display:none}
-#f-fut .fr-t{grid-column:1;grid-row:2;margin-top:10px}#f-fut .fr-t .r{grid-template-columns:118px 54px 30px 1fr;font-size:13px}#f-fut .fr .hd{align-items:flex-start}
+#f-fut .fr-m{flex:1;min-width:0;display:flex;flex-direction:column;gap:8px}
+#f-fut .fr .hd{display:flex;justify-content:space-between;align-items:baseline;gap:13px}
+#f-fut .fr h3{font-family:var(--serif);font-weight:400;font-size:27px;line-height:1.1;margin:0;color:#1D1915;white-space:nowrap}
+#f-fut .fr .hd b{font-family:var(--serif);font-weight:400;font-size:32px;line-height:1;color:var(--c)}
+#f-fut .fr p{margin:0;font-size:14.6px;line-height:1.45;color:#3F3A34}
+#f-fut .fr-sep{width:1px;align-self:stretch;margin:20px 0;background:#E4DDD1;flex:none}
+#f-fut .fr-t{width:377px;flex:none;display:flex;flex-direction:column;gap:7.5px}
+#f-fut .fr-t .r{display:flex;align-items:center;font-size:14.2px}
+#f-fut .fr-t .k{width:147px;flex:none;color:#76706A}
+#f-fut .fr-t .m{display:flex;gap:3.3px;flex:none}
+#f-fut .fr-t .m i{width:20px;height:5px;border-radius:2.5px;background:#E3DDD3}
+#f-fut .fr-t .m i.on{background:var(--c)}
+#f-fut .fr-t .n{width:37px;flex:none;margin-left:7px;font-family:var(--mono);font-weight:500;font-size:13.3px;color:var(--c)}
+#f-fut .fr-t .w{font-weight:600;color:#1D1915}
+#f-fut>.scap{position:absolute;left:84px;top:843px;margin:0;font-size:13.3px;color:#7A746B}
+#f-fut .fsk-rv{transform:scaleX(0);transition:transform .9s cubic-bezier(.45,0,.2,1) .2s}
+#f-fut.play .fsk-rv{transform:scaleX(1)}
+@media (prefers-reduced-motion:reduce){
+#f-fut .fsk-rv{transform:none;transition:none}
+}
+@media (max-width:760px){
+#f-fut .fsk,#f-fut .fsk .fcrit,#f-fut .frows,#f-fut>.scap{position:static;width:auto;height:auto}
+#f-fut .fsk{display:flex;flex-direction:column;gap:12px}
+#f-fut .fsk .fcrit li{padding:12px 0}
+#f-fut .fsank{display:none}
+#f-fut .fr{height:auto;flex-direction:column;align-items:stretch;padding:16px}
+#f-fut .fr-sep{display:none}
+#f-fut .fr-t{width:auto}
+#f-fut .fr-t .k{width:118px}
+#f-fut>.scap{margin-top:12px}
 }
 .frame .pno{position:absolute;right:40px;bottom:26px;font:500 13px var(--sans);color:var(--ink-3);letter-spacing:.04em}
 @media (max-width:760px){
@@ -618,10 +567,10 @@ ol.msrc.scap li::before{content:counter(s) ". "}
   <section class="frame slide" id="f-fut" style="left:2200px;top:0;width:1600px;height:900px">
     <span class="pno" aria-label="Page 2">2</span>
     <h2>Four key drivers shape the future of the AI data market</h2>
-    <div class="fwrap2 fsk">
+    <div class="fsk">
     <aside class="fcrit" data-a><ol><li><i>1</i><b>Outsourcing</b><span>How much AI data will labs and enterprises buy rather than build themselves?</span></li><li><i>2</i><b>Specialization</b><span>Do general models suffice, or do use cases need specialized, fine-tuned models?</span></li><li><i>3</i><b>Human judgment</b><span>How much will still come from people rather than synthetic data, AI judges or distillation?</span></li><li><i>4</i><b>Expert willingness</b><span>Will the right experts do the work at a workable price and quality?</span></li></ol></aside>
       <svg class="fsank" aria-hidden="true"></svg>
-      <div class="frows"><article class="fr" style="--c:#B0622F" data-p="0.5" data-a><div class="fr-m"><div class="hd"><h3>Frontier arms race</h3><b>50%</b></div><p>General models absorb specialist skills, and a few frontier labs buy heavily. Demand is strong but concentrated, and labs may bring the work in-house.</p></div><div class="fr-t"><div class="r"><span class="k">Outsourcing</span><span class="m"><i class=on></i><i class=on></i><i class=on></i></span><span class="n">3/3</span><span class="w">Few buyers</span></div><div class="r"><span class="k">Specialization</span><span class="m"><i class=on></i><i></i><i></i></span><span class="n">1/3</span><span class="w">General</span></div><div class="r"><span class="k">Human judgment</span><span class="m"><i class=on></i><i class=on></i><i class=on></i></span><span class="n">3/3</span><span class="w">High</span></div><div class="r"><span class="k">Expert willingness</span><span class="m"><i class=on></i><i class=on></i><i class=on></i></span><span class="n">3/3</span><span class="w">High pay</span></div></div></article><article class="fr" style="--c:#2E7A50" data-p="0.3" data-a><div class="fr-m"><div class="hd"><h3>Expert boutique boom</h3><b>30%</b></div><p>Specialized models win and expert judgment stays essential. Enterprises and open-weight builders join the labs as buyers, but experts guard their know-how.</p></div><div class="fr-t"><div class="r"><span class="k">Outsourcing</span><span class="m"><i class=on></i><i class=on></i><i class=on></i></span><span class="n">3/3</span><span class="w">Many buyers</span></div><div class="r"><span class="k">Specialization</span><span class="m"><i class=on></i><i class=on></i><i class=on></i></span><span class="n">3/3</span><span class="w">Specialized</span></div><div class="r"><span class="k">Human judgment</span><span class="m"><i class=on></i><i class=on></i><i class=on></i></span><span class="n">3/3</span><span class="w">High</span></div><div class="r"><span class="k">Expert willingness</span><span class="m"><i class=on></i><i class=on></i><i></i></span><span class="n">2/3</span><span class="w">Guarded</span></div></div></article><article class="fr" style="--c:#7A4E96" data-p="0.15" data-a><div class="fr-m"><div class="hd"><h3>Recursive self&#8209;improvement</h3><b>15%</b></div><p>Models generate their own training data and rewards wherever answers can be checked. People move to defining what is correct and overseeing the results.</p></div><div class="fr-t"><div class="r"><span class="k">Outsourcing</span><span class="m"><i class=on></i><i></i><i></i></span><span class="n">1/3</span><span class="w">In-house</span></div><div class="r"><span class="k">Specialization</span><span class="m"><i class=on></i><i></i><i></i></span><span class="n">1/3</span><span class="w">General</span></div><div class="r"><span class="k">Human judgment</span><span class="m"><i class=on></i><i class=on></i><i></i></span><span class="n">2/3</span><span class="w">Narrower</span></div><div class="r"><span class="k">Expert willingness</span><span class="m"><i class=on></i><i class=on></i><i></i></span><span class="n">2/3</span><span class="w">Elite few</span></div></div></article><article class="fr" style="--c:#A8434A" data-p="0.05" data-a><div class="fr-m"><div class="hd"><h3>The music stops</h3><b>5%</b></div><p>The AI spending cycle reverses. Budgets shrink, buyers trade frontier models for cheaper specialized ones, and costly human work gets automated.</p></div><div class="fr-t"><div class="r"><span class="k">Outsourcing</span><span class="m"><i class=on></i><i></i><i></i></span><span class="n">1/3</span><span class="w">Cut</span></div><div class="r"><span class="k">Specialization</span><span class="m"><i class=on></i><i class=on></i><i class=on></i></span><span class="n">3/3</span><span class="w">Cheaper models</span></div><div class="r"><span class="k">Human judgment</span><span class="m"><i class=on></i><i></i><i></i></span><span class="n">1/3</span><span class="w">Cut</span></div><div class="r"><span class="k">Expert willingness</span><span class="m"><i class=on></i><i class=on></i><i class=on></i></span><span class="n">3/3</span><span class="w">Eager</span></div></div></article></div>
+      <div class="frows"><article class="fr" style="--c:#B07548" data-p="0.5" data-a><div class="fr-m"><div class="hd"><h3>Frontier arms race</h3><b>50%</b></div><p>General models absorb specialist skills, and a few frontier labs buy heavily. Demand is strong but concentrated, and labs may bring the work in-house.</p></div><span class="fr-sep"></span><div class="fr-t"><div class="r"><span class="k">Outsourcing</span><span class="m"><i class=on></i><i class=on></i><i class=on></i></span><span class="n">3/3</span><span class="w">Few buyers</span></div><div class="r"><span class="k">Specialization</span><span class="m"><i class=on></i><i></i><i></i></span><span class="n">1/3</span><span class="w">General</span></div><div class="r"><span class="k">Human judgment</span><span class="m"><i class=on></i><i class=on></i><i class=on></i></span><span class="n">3/3</span><span class="w">High</span></div><div class="r"><span class="k">Expert willingness</span><span class="m"><i class=on></i><i class=on></i><i class=on></i></span><span class="n">3/3</span><span class="w">High pay</span></div></div></article><article class="fr" style="--c:#3E7A53" data-p="0.3" data-a><div class="fr-m"><div class="hd"><h3>Expert boutique boom</h3><b>30%</b></div><p>Specialized models win and expert judgment stays essential. Enterprises and open-weight builders join the labs as buyers, but experts guard their know-how.</p></div><span class="fr-sep"></span><div class="fr-t"><div class="r"><span class="k">Outsourcing</span><span class="m"><i class=on></i><i class=on></i><i class=on></i></span><span class="n">3/3</span><span class="w">Many buyers</span></div><div class="r"><span class="k">Specialization</span><span class="m"><i class=on></i><i class=on></i><i class=on></i></span><span class="n">3/3</span><span class="w">Specialized</span></div><div class="r"><span class="k">Human judgment</span><span class="m"><i class=on></i><i class=on></i><i class=on></i></span><span class="n">3/3</span><span class="w">High</span></div><div class="r"><span class="k">Expert willingness</span><span class="m"><i class=on></i><i class=on></i><i></i></span><span class="n">2/3</span><span class="w">Guarded</span></div></div></article><article class="fr" style="--c:#7A58A6" data-p="0.15" data-a><div class="fr-m"><div class="hd"><h3>Recursive self&#8209;improvement</h3><b>15%</b></div><p>Models generate their own training data and rewards wherever answers can be checked. People move to defining what is correct and overseeing the results.</p></div><span class="fr-sep"></span><div class="fr-t"><div class="r"><span class="k">Outsourcing</span><span class="m"><i class=on></i><i></i><i></i></span><span class="n">1/3</span><span class="w">In-house</span></div><div class="r"><span class="k">Specialization</span><span class="m"><i class=on></i><i></i><i></i></span><span class="n">1/3</span><span class="w">General</span></div><div class="r"><span class="k">Human judgment</span><span class="m"><i class=on></i><i class=on></i><i></i></span><span class="n">2/3</span><span class="w">Narrower</span></div><div class="r"><span class="k">Expert willingness</span><span class="m"><i class=on></i><i class=on></i><i></i></span><span class="n">2/3</span><span class="w">Elite few</span></div></div></article><article class="fr" style="--c:#A44848" data-p="0.05" data-a><div class="fr-m"><div class="hd"><h3>The music stops</h3><b>5%</b></div><p>The AI spending cycle reverses. Budgets shrink, buyers trade frontier models for cheaper specialized ones, and costly human work gets automated.</p></div><span class="fr-sep"></span><div class="fr-t"><div class="r"><span class="k">Outsourcing</span><span class="m"><i class=on></i><i></i><i></i></span><span class="n">1/3</span><span class="w">Cut</span></div><div class="r"><span class="k">Specialization</span><span class="m"><i class=on></i><i class=on></i><i class=on></i></span><span class="n">3/3</span><span class="w">Cheaper models</span></div><div class="r"><span class="k">Human judgment</span><span class="m"><i class=on></i><i></i><i></i></span><span class="n">1/3</span><span class="w">Cut</span></div><div class="r"><span class="k">Expert willingness</span><span class="m"><i class=on></i><i class=on></i><i class=on></i></span><span class="n">3/3</span><span class="w">Eager</span></div></div></article></div>
     </div>
     <p class="scap" data-a>Probabilities are our view over the next three to five years. Branch widths show probability. Driver ratings use a three-point scale.</p>
   </section>
@@ -635,7 +584,7 @@ ol.msrc.scap li::before{content:counter(s) ". "}
         <div><span class="mlab">Who buys</span><ol class="mbuy"><li>White-collar enterprises</li><li>PE- and VC-backed portfolios</li></ol></div>
         <div><span class="mlab">Why they buy</span><p class="mwhy">Off-the-shelf models miss the work that is specific to a firm. Custom data closes that gap, which cuts costs and raises productivity.</p></div>
         <div class="msz"><span class="mlab">2027 market, est.</span><span class="val">~$3B</span><div class="mbu-w" aria-hidden="true"><div class="mbu-in"><div class="fstrip"><div class="fsec"><div class="fs"><span class="fg"><span class="fo"></span><span class="fx inp"><b>2,000</b><small>largest, public or private</small></span></span><span class="fg"><span class="fo">×</span><span class="fx inp"><b>50%</b><small>deploying<sup>6</sup></small></span></span><span class="fg"><span class="fo">×</span><span class="fx inp"><b>$6M</b><small>AI app spend<sup>9</sup></small></span></span><span class="fg"><span class="fo">×</span><span class="fx inp"><b>50%</b><small>no app layer</small></span></span><span class="fg"><span class="fo">=</span><span class="fx res"><b>$3.0B</b><small>a year</small></span></span></div></div></div></div></div></div>
-        <div class="mfut"><span class="mlab">How it fares in each future</span><div class="mft first"><div class="fli" style="--c:#8A5A33"><i class="fd t" style="--j:0" role="img" aria-label="Solid"></i><div><b>Arms race <em>50%</em></b><span>Spreads revenue beyond a few labs, but only trusted providers win.</span></div></div></div><div class="mft"><div class="fli" style="--c:#2E7A50"><i class="fd s" style="--j:1" role="img" aria-label="Strong"></i><div><b>Boutique boom <em>30%</em></b><span>Companies tuning their own models need data and post-training help.</span></div></div></div><div class="mft"><div class="fli" style="--c:#2F4FA0"><i class="fd m" style="--j:2" role="img" aria-label="Mixed"></i><div><b>Recursive <em>15%</em></b><span>Every company’s workflows are unique, so guided implementation still helps.</span></div></div></div><div class="mft last"><div class="fli" style="--c:#7A4E96"><i class="fd t" style="--j:3" role="img" aria-label="Solid"></i><div><b>Music stops <em>5%</em></b><span>Productivity matters most: cheap, well-run models beat adding headcount.</span></div></div></div></div>
+        <div class="mfut"><span class="mlab">How it fares in each future</span><div class="mft first"><div class="fli" style="--c:#8A5A33"><i class="fd t" style="--j:0" role="img" aria-label="Solid"></i><div><b>Arms race <em>50%</em></b><span>Spreads revenue beyond a few labs, but only trusted providers win.</span></div></div></div><div class="mft"><div class="fli" style="--c:#2E7A50"><i class="fd s" style="--j:1" role="img" aria-label="Strong"></i><div><b>Boutique boom <em>30%</em></b><span>Companies tuning their own models need data and post-training help.</span></div></div></div><div class="mft"><div class="fli" style="--c:#2F4FA0"><i class="fd m" style="--j:2" role="img" aria-label="Mixed"></i><div><b>Recursive <em>15%</em></b><span>Every company’s workflows are unique, so guided implementation still helps.</span></div></div></div><div class="mft last"><div class="fli" style="--c:#7A58A6"><i class="fd t" style="--j:3" role="img" aria-label="Solid"></i><div><b>Music stops <em>5%</em></b><span>Productivity matters most: cheap, well-run models beat adding headcount.</span></div></div></div></div>
       </article>
       <div class="mgrid2">
       <article class="mcard" id="m-acq" data-a>
@@ -977,7 +926,7 @@ ol.msrc.scap li::before{content:counter(s) ". "}
       const from={...cur};
       const lineMoves=Math.abs(to.rx-from.rx)>1;
       const camDist=Math.hypot(to.cx-from.cx,to.cy-from.cy)*Math.min(from.s,to.s);
-      const dur=lineMoves?Math.max(900,Math.min(1400,650+camDist*.25)):Math.max(550,Math.min(850,450+camDist*.3));
+      const dur=lineMoves?Math.max(650,Math.min(1000,480+camDist*.18)):Math.max(420,Math.min(650,350+camDist*.22));
       const ls0=Math.log(from.s), ls1=Math.log(to.s), t0=performance.now();
       const lineSpan=[0,.8], camSpan=[0,1];
       stage.classList.add("moving");
@@ -1064,7 +1013,7 @@ ol.msrc.scap li::before{content:counter(s) ". "}
   function reaim(after){
     if(phone.matches||!cur){after&&after();return}
     cancelAnimationFrame(raf);
-    const t0=performance.now(), dur=reduce?0:750;
+    const t0=performance.now(), dur=reduce?0:500;
     const track=now=>{
       const to=target(STEPS[idx]), done=now-t0>=dur, a=done?1:.16;
       cur={...cur,cx:cur.cx+(to.cx-cur.cx)*a,cy:cur.cy+(to.cy-cur.cy)*a,s:Math.exp(Math.log(cur.s)+(Math.log(to.s)-Math.log(cur.s))*a)};
@@ -1094,24 +1043,32 @@ ol.msrc.scap li::before{content:counter(s) ". "}
     d.addEventListener("toggle",()=>{fr===mapF?fitMap():fitFrame(fr);reaim()});
   });
 
-  /* ---------- slide 2 sankey: driver box to each future, width by probability ---------- */
+  /* ---------- slide 2 sankey: one trunk out of the drivers box splits into the four futures ---------- */
   (function(){
     const wrap=document.querySelector("#f-fut .fsk"), svg=wrap&&wrap.querySelector(".fsank");if(!svg)return;
-    const W=svg.clientWidth,H=svg.clientHeight, rows=[...wrap.querySelectorAll(".fr")], top0=svg.getBoundingClientRect().top, sc=svg.getBoundingClientRect().height/H||1;
+    const W=1432,H=643,k=5/6, x0=(534-100)*k, xs=x0+40*k, x1=(771-100)*k, xm=(xs+x1)/2, rad=34*k;
+    const rows=[...wrap.querySelectorAll(".fr")], ps=rows.map(r=>+r.dataset.p), tot=ps.reduce((a,b)=>a+b,0);
+    const span=340*k, top=(430-214)*k, cardH=153, gap=10;
+    const el=(n,a)=>{const e=document.createElementNS(NS,n);for(const q in a)e.setAttribute(q,a[q]);return e};
     svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
-    const span=H*.62, gap=6, ps=rows.map(r=>+r.dataset.p), tot=ps.reduce((a,b)=>a+b,0), avail=span-gap*(rows.length-1);
-    let y=(H-span)/2; const defs=document.createElementNS(NS,"defs");svg.appendChild(defs);
-    rows.forEach((r,k)=>{
-      const p=ps[k], c=getComputedStyle(r).getPropertyValue("--c").trim(), h0=avail*p/tot, y0=y; y+=h0+gap;
-      const rb=r.getBoundingClientRect(), cy=(rb.top-top0)/sc+rb.height/sc/2, h1=Math.max(8,rb.height/sc*.85*p/.5*.55), y1=cy-h1/2;
-      const g=document.createElementNS(NS,"linearGradient");g.id="fsg"+k;g.setAttribute("x1",0);g.setAttribute("x2",W);g.setAttribute("gradientUnits","userSpaceOnUse");
-      [[0,"#6B4A2E",.06],[.35,"#8A6A4E",.1],[.7,c,.22],[1,c,.42]].forEach(([o,col,a])=>{const st=document.createElementNS(NS,"stop");st.setAttribute("offset",o);st.setAttribute("stop-color",col);st.setAttribute("stop-opacity",a);g.appendChild(st)});
-      defs.appendChild(g);
-      const m=W*.5, band=(a,b,c2,d)=>`M0 ${a} C${m} ${a} ${m} ${c2} ${W} ${c2} L${W} ${d} C${m} ${d} ${m} ${b} 0 ${b} Z`;
-      const f=document.createElementNS(NS,"path");f.setAttribute("d",band(y0,y0+h0,y1,y1+h1));f.setAttribute("fill",`url(#fsg${k})`);f.style.setProperty("--k",k);svg.appendChild(f);
-      const n=Math.max(3,Math.round(h0/5));
-      for(let i=0;i<=n;i++){const a=y0+h0*i/n,b=y1+h1*i/n,l=document.createElementNS(NS,"path");
-        l.setAttribute("d",`M0 ${a} C${m} ${a} ${m} ${b} ${W} ${b}`);l.setAttribute("fill","none");l.setAttribute("stroke",`url(#fsg${k})`);l.setAttribute("stroke-width",.8);l.style.setProperty("--k",k);svg.appendChild(l)}
+    const defs=el("defs",{}), clip=el("clipPath",{id:"fskClip"}), rv=el("rect",{class:"fsk-rv",x:0,y:0,width:W,height:H});
+    clip.appendChild(rv);defs.appendChild(clip);svg.appendChild(defs);
+    const g=el("g",{"clip-path":"url(#fskClip)"});svg.appendChild(g);
+    const tan="rgb(190,160,124)";
+    g.appendChild(el("path",{d:`M${x0} ${top-rad} Q${x0} ${top} ${x0+rad} ${top} L${x0} ${top} Z M${x0} ${top+span+rad} Q${x0} ${top+span} ${x0+rad} ${top+span} L${x0} ${top+span} Z`,fill:tan,"fill-opacity":.32}));
+    const grad=(id,c,stops)=>{const lg=el("linearGradient",{id,x1:x0,y1:0,x2:x1,y2:0,gradientUnits:"userSpaceOnUse"});stops.forEach(([o,col,a])=>lg.appendChild(el("stop",{offset:o,"stop-color":col,"stop-opacity":a})));defs.appendChild(lg)};
+    const curve=(a,b)=>`M${x0} ${a} H${xs} C${xm} ${a} ${xm} ${b} ${x1} ${b}`;
+    let y=top;
+    rows.forEach((r,i)=>{
+      const c=getComputedStyle(r).getPropertyValue("--c").trim(), h=span*ps[i]/tot, a0=y, a1=y+h; y=a1;
+      const cy=i*(cardH+gap)+cardH/2, b0=cy-h/2, b1=cy+h/2;
+      grad("fg"+i,c,[[0,tan,.32],[.18,tan,.3],[1,c,.3]]);
+      grad("fs"+i,c,[[0,tan,.85],[.18,tan,.85],[.75,c,.95],[1,c,1]]);
+      g.appendChild(el("path",{d:`M${x0} ${a0} H${xs} C${xm} ${a0} ${xm} ${b0} ${x1} ${b0} V${b1} C${xm} ${b1} ${xm} ${a1} ${xs} ${a1} H${x0} Z`,fill:`url(#fg${i})`}));
+      const n=Math.max(1,Math.round(h/(3.04*k)));let d="";
+      for(let s=0;s<n;s++){const t=(s+.5)/n;d+=curve(a0+h*t,b0+h*t)+" "}
+      g.appendChild(el("path",{d,fill:"none",stroke:`url(#fs${i})`,"stroke-width":.95,"stroke-opacity":.8}));
+      if(i>0)g.appendChild(el("path",{d:`M${xs} ${a0} C${xm} ${a0} ${xm} ${b0} ${x1} ${b0}`,fill:"none",stroke:"#FCFBF8","stroke-width":1.4}));
     });
   })();
 
@@ -1132,7 +1089,7 @@ ol.msrc.scap li::before{content:counter(s) ". "}
     document.getElementById("count").textContent=`1 / ${STEPS.length}`;window.__chips(0);
     document.getElementById("label").textContent=STEPS[0].s;
     if(reduce){cur.rx=to.rx;setReveal(to.rx)}
-    else{const t0=performance.now()+300,dur=2000;
+    else{const t0=performance.now()+200,dur=1200;
       const f=now=>{const t=clamp((now-t0)/dur);cur.rx=X0+(to.rx-X0)*ease(t);setReveal(cur.rx);if(t<1)raf=requestAnimationFrame(f)};
       raf=requestAnimationFrame(f)}
   }
