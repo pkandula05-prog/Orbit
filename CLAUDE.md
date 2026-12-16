@@ -36,7 +36,7 @@ This is an onsite case for a Strategic Finance Lead role at AfterQuery, an AI tr
 
 ## The deck (slide by slide)
 
-The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover, Market forces, Opportunity, Economics, How we win, Decision) jump to each slide, and the bottom-left slide label is hidden. Every slide has a page number in the bottom-right corner. The arrow keys always move the slides, even after clicking a button or the chart. Slide moves take about 0.7 to 1 second and content fades in over about 0.8 seconds, each item about 80ms after the last, rising 14px. The camera fits each slide closely, and the frosted glass is thin enough that the threads show faintly. Each "Sources" toggle opens its list in place, and the slide grows to fit it.
+The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover, Market forces, Opportunity, Economics, How we win, Decision) jump to each slide (a mouse click blurs the chip, so its keyboard focus ring only shows when tabbing), and the bottom-left slide label is hidden. Every slide has a page number in the bottom-right corner. The arrow keys always move the slides, even after clicking a button or the chart. Slide moves take about 0.7 to 1 second and content fades in over about 0.8 seconds, each item about 80ms after the last, rising 14px. The camera fits each slide closely, and the frosted glass is thin enough that the threads show faintly. Each "Sources" toggle opens its list in place, and the slide grows to fit it.
 
 
 1. **Cover.** "AfterQuery Investment Proposal" in title case, the subtitle "Invest in enterprise specialization. Approve up to $2.85M in annual commitments during the first 90 days.", the byline "Praneeth Kandula / December 2026", and a gradient band with no text in it.
@@ -51,16 +51,16 @@ The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover,
    - The other four areas sit in a 2×2 grid on the right: data acquisition, RL environments, benchmarks and physical AI.
    - A "Sizing methodology" toggle and a Sources section complete the slide.
 4. **Plan.** "Enterprise specialization could earn $102M of revenue in two years." (15.75 + 86.55; the user asked for a two-year title that names revenue)
-   - Four key-assumption boxes on the left: customer, product, pricing, and cost and cash.
+   - Four key-assumption boxes on the left: customer, product, pricing, and cost and cash. The user removed the "cash bottoms at $18.1M" bullet (the plan spends about $16.8M in 2027 of the $20M). Boxes use `flex:1 1 auto`, so spare height is shared evenly.
    - Three quarterly charts on the right: revenue, gross profit, and cash collected against cash spent with the net.
    - A "Full P&L" toggle shows the quarterly P&L table.
 5. **How we win.** "Competitors are closing in, so what we decide now shapes who wins." (The user wants the point to be the decisions made now, not timing.)
    - A competitive chart. Scale AI, Surge and AfterQuery sit close together on revenue concentration, slightly above Mercor.
    - Four tiles:
      1. Build an aggressive outbound go-to-market motion.
-     2. Turn model failures into proprietary infrastructure: our expert network turns each failure mode into evaluation frameworks, grading rubrics and training environments. (Replaced "Prove the return"; the Deloitte CFO source went with it.)
+     2. Turn model failures into proprietary infrastructure: "Every engagement shows us new failure modes. We add them to our library of evaluations, rubrics and training environments, without the customer’s data, so each new project starts further along." (The user chose the compounding framing; "without the customer’s data" keeps it consistent with tile 4.)
      3. Land one bundle, then grow by workflow.
-     4. Keep each customer's data secure. 73% of executives name data privacy and security as their top AI risk.
+     4. Keep each customer's data secure: "73% of executives name data privacy and security as their top AI risk¹, so we raise security in every sales conversation, starting with the first call."
 6. **90-day ask.** "Approve $2.85M to accelerate the enterprise pipeline in 90 days."
    - A cost table, $2.84M in total (see the model basis section). There is no closing line under it.
    - Three milestones, each with a target and a decision (from the user's table). Labels start with a capital letter, and there is no "Decision" label above the decision text:
