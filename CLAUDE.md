@@ -6,6 +6,7 @@ This file holds everything a new session needs to continue the AfterQuery (AQ) c
 
 - `afterquery-deck.html` is the presentation as one self-contained HTML file. Open it in a browser and use the arrow keys to step through.
 - `afterquery-workbook.xlsx` is the workbook. It has three tabs (Market sizing, Financial model, 90-day ask), all with live formulas. Assumptions sit on the left; calculations and the model sit on the right.
+- `AfterQuery-Investment-Proposal.pdf` is the PDF export: six 1600×1020 pages, titles aligned, sources open in 10px type, toggles hidden. It is built by `pdf2.js` in the scratchpad (injected print CSS, then PIL).
 - The live artifact is at https://claude.ai/artifact/S4jT8d3GkuxxjazvLPUFn9 (slug `caf9dbdf-e9f7-4346-81e4-0cabc84b596a`). It is private to the owner.
 - The Python model the deck was built from is `plan.py` (in the session's working folder `/home/user/deck/model/`, not in this repo). The workbook reproduces it exactly.
 
@@ -26,7 +27,7 @@ This is an onsite case for a Strategic Finance Lead role at AfterQuery, an AI tr
 - Every figure is sourced or labelled as our assumption. Nothing is made up.
 - Slides are 1600×900 frames, light mode only.
 - Sentence case everywhere except the cover title, which is title case; no all-caps.
-- No blue anywhere, including input cells in the workbook. The workbook marks inputs with brown bold text on a beige fill.
+- No blue anywhere, including input cells in the workbook. The one exception, at the user's request: the quarterly revenue bars on slide 4 are blue (#3F6A94). The workbook marks inputs with brown bold text on a beige fill.
 - The palette is warm browns and umber, with green (#2E7A50) for gross profit and red (#9C4532) for negatives.
 - Boxes use outlines, not heavy top borders.
 - Titles fit on one line and are full sentences.
