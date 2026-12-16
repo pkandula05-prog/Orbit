@@ -57,7 +57,7 @@ The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover,
    - A competitive chart. Scale AI, Surge and AfterQuery sit close together on revenue concentration, slightly above Mercor.
    - Four tiles:
      1. Build an aggressive outbound go-to-market motion.
-     2. Prove the return, then turn it into a case study.
+     2. Turn model failures into proprietary infrastructure: our expert network turns each failure mode into evaluation frameworks, grading rubrics and training environments. (Replaced "Prove the return"; the Deloitte CFO source went with it.)
      3. Land one bundle, then grow by workflow.
      4. Keep each customer's data secure. 73% of executives name data privacy and security as their top AI risk.
 6. **90-day ask.** "Approve $2.5M to accelerate the enterprise pipeline in 90 days."
@@ -69,7 +69,7 @@ The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover,
 
 **Open items:**
 
-- Verify the Deloitte figures: 73% name security as their top risk, and about half of CFOs can't show a measurable AI outcome.
+- Verify the Deloitte figure: 73% name security as their top risk.
 - Decide whether to rename the artifact, which is still titled "Where AfterQuery goes next".
 - Write the AI-use disclosure.
 - Prepare Part 2 on sales compensation.
