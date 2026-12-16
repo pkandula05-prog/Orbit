@@ -98,8 +98,8 @@ svg text{font-family:var(--mono)}
 table{border-collapse:collapse;width:100%;font-size:21px}
 td,th{border-bottom:1px solid var(--rule);padding:14px 10px;text-align:left;vertical-align:top;line-height:1.4}
 th{font-family:var(--sans);font-weight:400;font-size:16px;color:var(--ink-3)}
-.play [data-a]{animation:rise .45s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:calc(var(--i,0)*55ms + 60ms)}
-@keyframes rise{from{opacity:0;transform:translateY(26px)}}
+.play [data-a]{animation:rise .8s cubic-bezier(.25,.6,.3,1) backwards;animation-delay:calc(var(--i,0)*80ms + 100ms)}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
 @keyframes draw{from{stroke-dashoffset:1}}
 @keyframes pop{from{transform:scale(0)}}
 .frame.pending [data-a]{opacity:0}
@@ -154,7 +154,7 @@ h3{font-size:20px}
 .msrc{margin:10px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:40px;font-size:12.5px;line-height:1.45;color:var(--ink-3);counter-reset:s}
 .msrc li{break-inside:avoid;margin-bottom:2px;counter-increment:s}
 .msrc li::before{content:counter(s) ". ";font-family:var(--mono)}
-.play .mcard .fd{animation:pop .45s cubic-bezier(.3,1.6,.5,1) backwards;animation-delay:calc(var(--i,0)*55ms + 450ms + var(--j,0)*45ms)}
+.play .mcard .fd{animation:pop .45s cubic-bezier(.3,1.6,.5,1) backwards;animation-delay:calc(var(--i,0)*80ms + 650ms + var(--j,0)*60ms)}
 .frame.pending .mcard .fd{transform:scale(0)}
 @media (max-width:760px){
 .mcard{grid-row:auto;display:flex;flex-direction:column;padding:6px 18px 8px}

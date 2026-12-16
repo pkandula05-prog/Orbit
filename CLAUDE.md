@@ -35,7 +35,7 @@ This is an onsite case for a Strategic Finance Lead role at AfterQuery, an AI tr
 
 ## The deck (slide by slide)
 
-The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover, Market forces, Opportunity, Economics, How we win, Decision) jump to each slide, and the bottom-left slide label is hidden. Every slide has a page number in the bottom-right corner. The arrow keys always move the slides, even after clicking a button or the chart. Slide moves take about 0.7 to 1 second and content fades in quickly. The camera fits each slide closely, and the frosted glass is thin enough that the threads show faintly. Each "Sources" toggle opens its list in place, and the slide grows to fit it.
+The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover, Market forces, Opportunity, Economics, How we win, Decision) jump to each slide, and the bottom-left slide label is hidden. Every slide has a page number in the bottom-right corner. The arrow keys always move the slides, even after clicking a button or the chart. Slide moves take about 0.7 to 1 second and content fades in over about 0.8 seconds, each item about 80ms after the last, rising 14px. The camera fits each slide closely, and the frosted glass is thin enough that the threads show faintly. Each "Sources" toggle opens its list in place, and the slide grows to fit it.
 
 
 1. **Cover.** "AfterQuery Investment Proposal" in title case, the subtitle "Invest in enterprise specialization. Approve up to $2.5M in annual commitments during the first 90 days.", the byline "Praneeth Kandula / December 2026", and a gradient band with no text in it.
