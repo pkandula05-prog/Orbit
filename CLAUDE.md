@@ -52,7 +52,7 @@ The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover,
    - A "Sizing methodology" toggle and a Sources section complete the slide.
 4. **Plan.** "Enterprise specialization could earn $102M of revenue in two years." (15.75 + 86.55; the user asked for a two-year title that names revenue)
    - Four key-assumption boxes on the left: customer, product, pricing, and cost and cash. The user removed the "cash bottoms at $18.1M" bullet (the plan spends about $16.8M in 2027 of the $20M). Boxes use `flex:1 1 auto`, so spare height is shared evenly.
-   - Three quarterly charts on the right: revenue, gross profit, and cash collected against cash spent with the net.
+   - Three quarterly charts on the right: revenue, gross profit, and cash collected against cash spent with the net. The gross profit header shows each year's margin: "2027 $8.9M (56%) · 2028 $53.5M (62%)" (gen.py writes it). The staffing bullet says "G&A at 20% of S&M and R&D".
    - A "Full P&L" toggle shows the quarterly P&L table.
 5. **How we win.** "Competitors are closing in, so what we decide now shapes who wins." (The user wants the point to be the decisions made now, not timing.)
    - A competitive chart. Scale AI, Surge and AfterQuery sit close together on revenue concentration, slightly above Mercor.
@@ -77,16 +77,16 @@ The slides sit 600px apart on one horizontal path. Menu chips at the top (Cover,
 
 ## Model basis now: the user's workbook v5 (Dec 16, 2026)
 
-The deck now follows the user's own workbook (`AfterQuery_Market_Size__Model_Workbook.xlsx`, latest upload `4f852582-…`, Dec 16, which cut the bundle price from $3.5M to $3M; the one before, `69dcadb1-…`, cut commission from 8% to 5% of bookings). v4 changed only the Financial model tab: signings 0/1/4/5 in 2027 and 10/8/6/6 in 2028, customer success 2 → 4, marketing at least $0.05M a quarter, and 2028 formulas now use the E columns. Do not edit the user's workbook; read it only. Sections further down describe the older $3M model and are kept for history.
+The deck now follows the user's own workbook (`AfterQuery_Market_Size__Model_Workbook.xlsx`; latest upload `7f844daa-…`, Dec 17, which only changed the benchmarks enterprise count to 500–600; before that `ad2c4379-…` rebased the enterprise TAM, and `4f852582-…`, Dec 16, which cut the bundle price from $3.5M to $3M; the one before, `69dcadb1-…`, cut commission from 8% to 5% of bookings). v4 changed only the Financial model tab: signings 0/1/4/5 in 2027 and 10/8/6/6 in 2028, customer success 2 → 4, marketing at least $0.05M a quarter, and 2028 formulas now use the E columns. Do not edit the user's workbook; read it only. Sections further down describe the older $3M model and are kept for history.
 
-- **Market sizing.** On the map cards, headline sizes are whole numbers: $2–5B for enterprise, $1–2B for data acquisition, $3–6B for RL, $96–250M for benchmarks and $120–360M for physical AI. The formula strips keep the decimals.
+- **Market sizing.** On the map cards, headline sizes are whole numbers: $2–5B for enterprise, $1–2B for data acquisition, $3–6B for RL, $80–220M for benchmarks and $120–360M for physical AI. Benchmarks' headline and strip total are rounded to the nearest $10M at the user's request. The formula strips keep the decimals.
 
   | Area | Size |
   |---|---|
   | Enterprise (upload `ad2c4379-…`): Fortune 1000 × 50–60% deploying (KPMG) × $15–20M LLM spend per company (a16z) × 30–40% specialization share (illustrative assumption) | $2.25–4.8B (strip shows $2.3–4.8B) |
   | Data acquisition: sell rates 0.5/2/3% low, 1/4/6% high; 617–1,234 sellers; $828M–1.7B paid; ÷0.7 | $1.2–2.4B |
   | RL: $0.75–1B per lab (The Information) × 4–6 labs | $3–6B |
-  | Benchmarks: labs 15–20 × 4–6 releases × 15–20 runs × 100 tasks (Mercor) × $500 (Epoch) = $45–120M; enterprises 1,000 × 45–55% × 2–4 × $25K = $23–55M; ÷0.7 | $96–250M |
+  | Benchmarks (upload `7f844daa-…`): labs 15–20 × 4–6 releases × 15–20 runs × 100 tasks (Mercor) × $500 (Epoch) = $45–120M; enterprises 500–600 deploying (KPMG) × 45–55% × 2–4 × $25K = $11–33M; total cost $56–153M; ÷0.7 | $80.4–218.6M (shown as $80–220M) |
   | Physical AI: 10M h × 4–6% × $30–40 × 10–15 companies | $120–360M |
 
   - Map sources are numbered [1]–[10] to match the workbook: Census, micro1/Polyshares/Spirit, The Information "Co-Workers" (Sep 16, 2025), Vals AI, Mercor APEX, Epoch AI, KPMG, LangChain, Goldman Sachs, a16z.
